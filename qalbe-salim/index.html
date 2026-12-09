@@ -3,10 +3,10 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Qalbe Salim — Privacy Policy & Data Safety Center | ক্বালবে সালীম</title>
-  <meta name="description" content="Official Privacy Policy & Google Play Data Safety Center for Qalbe Salim (org.nayagram.qalbesalim) — 100% Offline, Zero-Tracking, Open-Source Islamic Companion by NayaGram Platform." />
-  <meta property="og:title" content="Qalbe Salim — Official Privacy Policy" />
-  <meta property="og:description" content="100% Offline Islamic App with Zero INTERNET Permission, Zero Data Collection, and Full Multilingual Privacy Transparency." />
+  <title>Qalbe Salim (ক্বালবে সালীম) — Official Privacy Policy & Data Safety Center</title>
+  <meta name="description" content="Official International Privacy Policy & Google Play Data Safety Center for Qalbe Salim (org.nayagram.qalbesalim) — 100% Offline, Zero-Tracking, Open-Source Islamic Companion by NayaGram Platform." />
+  <meta property="og:title" content="Qalbe Salim — Official Privacy Policy & Data Safety" />
+  <meta property="og:description" content="100% Offline Islamic App with Zero INTERNET Permission, Zero Data Collection, and 7-Language Privacy Transparency." />
   <meta property="og:image" content="https://i.postimg.cc/CKy77VYz/Qalbe-Salim.png" />
   <meta property="og:type" content="website" />
   <meta name="theme-color" content="#06204A" />
@@ -16,19 +16,20 @@
   <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Hind+Siliguri:wght@400;500;600;700&family=Noto+Naskh+Arabic:wght@400;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
   <style>
     :root {
-      --bg: #f1f6fc;
+      --bg: #eef5fc;
       --surface: #ffffff;
-      --surface-soft: #f6faff;
-      --border: #d6e4f5;
-      --ink: #081d38;
-      --muted: #4b6584;
+      --surface-soft: #f5faff;
+      --border: #d2e2f5;
+      --ink: #071c36;
+      --muted: #476282;
       --sapphire: #0b3a75;
       --royal: #1d4ed8;
       --cyan: #0891b2;
       --emerald: #059669;
       --violet: #6d28d9;
       --shadow: 0 14px 36px rgba(11, 58, 117, 0.08);
-      --hero-bg: linear-gradient(135deg, #06204a 0%, #0b4f82 52%, #057a62 100%);
+      --hero-bg: linear-gradient(135deg, #051c42 0%, #0a4b7d 52%, #057a62 100%);
+      --header-h: 64px;
     }
     html.dark {
       --bg: #040d1e;
@@ -42,8 +43,8 @@
       --cyan: #22d3ee;
       --emerald: #34d399;
       --violet: #a78bfa;
-      --shadow: 0 18px 42px rgba(0, 0, 0, 0.45);
-      --hero-bg: linear-gradient(135deg, #051633 0%, #0a3c66 55%, #045b4a 100%);
+      --shadow: 0 18px 42px rgba(0, 0, 0, 0.48);
+      --hero-bg: linear-gradient(135deg, #04132d 0%, #093a64 55%, #045b4a 100%);
     }
     * { box-sizing: border-box; margin: 0; padding: 0; }
     html { scroll-behavior: smooth; }
@@ -51,7 +52,8 @@
       font-family: 'Plus Jakarta Sans', 'Hind Siliguri', 'Noto Naskh Arabic', system-ui, -apple-system, sans-serif;
       background: var(--bg);
       color: var(--ink);
-      line-height: 1.72;
+      line-height: 1.74;
+      padding-top: var(--header-h);
       transition: background 0.25s ease, color 0.25s ease;
     }
     html[dir="rtl"] body {
@@ -60,109 +62,133 @@
     a { color: var(--royal); text-decoration: none; }
     a:hover { text-decoration: underline; }
 
-    /* Top Sticky Navigation */
+    /* Always-Visible Fixed Single-Row Top Header (never hides or wraps Qalbe Salim logo & title) */
     .topbar {
-      position: sticky;
+      position: fixed;
       top: 0;
-      z-index: 50;
-      backdrop-filter: blur(14px);
-      -webkit-backdrop-filter: blur(14px);
-      background: rgba(255, 255, 255, 0.86);
+      left: 0;
+      right: 0;
+      height: var(--header-h);
+      z-index: 1000;
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      background: rgba(255, 255, 255, 0.92);
       border-bottom: 1px solid var(--border);
+      box-shadow: 0 4px 20px rgba(7, 28, 54, 0.06);
     }
     html.dark .topbar {
-      background: rgba(10, 26, 52, 0.88);
+      background: rgba(10, 26, 52, 0.94);
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.35);
+    }
+    .read-progress {
+      position: absolute;
+      left: 0;
+      bottom: 0;
+      height: 3px;
+      width: 0%;
+      background: linear-gradient(90deg, #1d4ed8, #06b6d4, #10b981);
+      transition: width 0.1s linear;
     }
     .topbar-inner {
-      max-width: 1120px;
+      max-width: 1140px;
+      height: 100%;
       margin: 0 auto;
-      padding: 12px 18px;
+      padding: 0 16px;
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 12px;
-      flex-wrap: wrap;
+      gap: 10px;
+      flex-wrap: nowrap;
     }
     .brand {
       display: flex;
       align-items: center;
-      gap: 11px;
+      gap: 10px;
+      min-width: 0;
+      flex: 1 1 auto;
+      text-decoration: none !important;
     }
     .brand img {
-      width: 42px;
-      height: 42px;
+      width: 38px;
+      height: 38px;
       border-radius: 50%;
       object-fit: cover;
-      box-shadow: 0 4px 12px rgba(8, 145, 178, 0.28);
-      border: 2px solid rgba(8, 145, 178, 0.35);
+      flex-shrink: 0;
+      border: 2px solid rgba(8, 145, 178, 0.4);
+      box-shadow: 0 3px 10px rgba(8, 145, 178, 0.25);
+      background: #fff;
+    }
+    .brand-text {
+      min-width: 0;
+      overflow: hidden;
     }
     .brand-title {
       font-weight: 800;
-      font-size: 1.08rem;
+      font-size: 1.02rem;
       color: var(--ink);
       line-height: 1.2;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
     }
     .brand-sub {
-      font-size: 0.74rem;
-      color: var(--muted);
-      font-weight: 600;
-    }
-    .controls {
-      display: flex;
-      align-items: center;
-      gap: 8px;
-      flex-wrap: wrap;
-    }
-    .lang-bar {
-      display: flex;
-      align-items: center;
-      gap: 4px;
-      background: var(--surface-soft);
-      border: 1px solid var(--border);
-      padding: 4px;
-      border-radius: 12px;
-      flex-wrap: wrap;
-    }
-    .lang-btn {
-      border: none;
-      background: transparent;
-      color: var(--muted);
-      font-family: inherit;
-      font-size: 0.78rem;
+      font-size: 0.72rem;
+      color: var(--emerald);
       font-weight: 700;
-      padding: 6px 10px;
-      border-radius: 8px;
-      cursor: pointer;
-      transition: all 0.18s ease;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
     }
-    .lang-btn:hover { color: var(--ink); background: rgba(8, 145, 178, 0.08); }
-    .lang-btn.active {
-      background: linear-gradient(135deg, #059669, #0891b2);
-      color: #ffffff;
-      box-shadow: 0 3px 10px rgba(8, 145, 178, 0.28);
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-shrink: 0;
     }
-    .icon-btn {
+    .lang-select {
+      appearance: none;
+      -webkit-appearance: none;
       border: 1px solid var(--border);
-      background: var(--surface);
+      background: var(--surface-soft);
       color: var(--ink);
       font-family: inherit;
       font-size: 0.8rem;
       font-weight: 700;
-      padding: 7px 11px;
+      padding: 7px 26px 7px 10px;
+      border-radius: 10px;
+      cursor: pointer;
+      background-image: linear-gradient(45deg, transparent 50%, var(--cyan) 50%), linear-gradient(135deg, var(--cyan) 50%, transparent 50%);
+      background-position: calc(100% - 13px) 52%, calc(100% - 8px) 52%;
+      background-size: 5px 5px, 5px 5px;
+      background-repeat: no-repeat;
+    }
+    html[dir="rtl"] .lang-select {
+      padding: 7px 10px 7px 26px;
+      background-position: 10px 52%, 15px 52%;
+    }
+    .icon-btn {
+      border: 1px solid var(--border);
+      background: var(--surface-soft);
+      color: var(--ink);
+      font-family: inherit;
+      font-size: 0.82rem;
+      font-weight: 700;
+      width: 36px;
+      height: 36px;
       border-radius: 10px;
       cursor: pointer;
       display: inline-flex;
       align-items: center;
-      gap: 6px;
+      justify-content: center;
       transition: all 0.18s ease;
     }
     .icon-btn:hover { border-color: var(--cyan); color: var(--cyan); }
 
     /* Container */
     .container {
-      max-width: 1120px;
+      max-width: 1140px;
       margin: 0 auto;
-      padding: 26px 18px 64px;
+      padding: 22px 16px 64px;
     }
 
     /* Hero */
@@ -170,19 +196,19 @@
       background: var(--hero-bg);
       color: #ffffff;
       border-radius: 28px;
-      padding: 34px 30px;
-      box-shadow: 0 22px 48px rgba(6, 32, 74, 0.25);
+      padding: 32px 28px 26px;
+      box-shadow: 0 22px 48px rgba(6, 32, 74, 0.24);
       position: relative;
       overflow: hidden;
-      margin-bottom: 24px;
+      margin-bottom: 22px;
     }
-    .hero::after {
+    .hero::before {
       content: "";
       position: absolute;
       inset-inline-end: -70px;
       top: -70px;
-      width: 260px;
-      height: 260px;
+      width: 280px;
+      height: 280px;
       border-radius: 50%;
       background: radial-gradient(circle, rgba(34, 211, 238, 0.28), transparent 70%);
       pointer-events: none;
@@ -196,46 +222,85 @@
       z-index: 1;
     }
     .hero-logo {
-      width: 92px;
-      height: 92px;
+      width: 96px;
+      height: 96px;
       border-radius: 50%;
       object-fit: cover;
-      border: 3px solid rgba(255, 255, 255, 0.35);
-      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.32);
+      border: 3px solid rgba(255, 255, 255, 0.42);
+      box-shadow: 0 14px 32px rgba(0, 0, 0, 0.34);
       background: #fff;
     }
-    .hero h1 {
-      font-size: clamp(1.55rem, 3vw, 2.25rem);
+    .hero-kicker {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 0.76rem;
       font-weight: 800;
-      line-height: 1.25;
-      margin-bottom: 8px;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: #6ee7b7;
+      margin-bottom: 6px;
+    }
+    .hero h1 {
+      font-size: clamp(1.5rem, 3vw, 2.25rem);
+      font-weight: 800;
+      line-height: 1.24;
+      margin-bottom: 10px;
     }
     .hero p {
-      color: rgba(255, 255, 255, 0.9);
-      font-size: 0.98rem;
-      max-width: 760px;
+      color: rgba(255, 255, 255, 0.92);
+      font-size: 0.96rem;
+      max-width: 780px;
       margin-bottom: 16px;
     }
     .meta-strip {
       display: flex;
       flex-wrap: wrap;
-      gap: 10px;
+      gap: 8px;
+      margin-bottom: 16px;
     }
     .meta-chip {
       background: rgba(255, 255, 255, 0.14);
-      border: 1px solid rgba(255, 255, 255, 0.22);
+      border: 1px solid rgba(255, 255, 255, 0.24);
       color: #ffffff;
-      padding: 6px 12px;
+      padding: 5px 11px;
       border-radius: 10px;
+      font-size: 0.78rem;
+      font-weight: 700;
+    }
+    .hero-lang-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      padding-top: 14px;
+      border-top: 1px solid rgba(255, 255, 255, 0.16);
+      position: relative;
+      z-index: 1;
+    }
+    .lang-pill {
+      border: 1px solid rgba(255, 255, 255, 0.26);
+      background: rgba(255, 255, 255, 0.1);
+      color: #ffffff;
+      font-family: inherit;
       font-size: 0.8rem;
       font-weight: 700;
-      backdrop-filter: blur(6px);
+      padding: 6px 12px;
+      border-radius: 10px;
+      cursor: pointer;
+      transition: all 0.18s ease;
+    }
+    .lang-pill:hover { background: rgba(255, 255, 255, 0.2); }
+    .lang-pill.active {
+      background: #ffffff;
+      color: #06204a;
+      border-color: #ffffff;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
     }
 
-    /* Trust KPI Row */
+    /* KPI Row */
     .kpi-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(225px, 1fr));
       gap: 14px;
       margin-bottom: 24px;
     }
@@ -252,7 +317,7 @@
       text-transform: uppercase;
       letter-spacing: 0.04em;
       color: var(--emerald);
-      margin-bottom: 6px;
+      margin-bottom: 5px;
     }
     .kpi-val {
       font-size: 1.08rem;
@@ -260,21 +325,18 @@
       color: var(--ink);
       margin-bottom: 4px;
     }
-    .kpi-desc {
-      font-size: 0.84rem;
-      color: var(--muted);
-    }
+    .kpi-desc { font-size: 0.84rem; color: var(--muted); }
 
-    /* Layout Grid */
+    /* Main 2-column layout */
     .layout {
       display: grid;
-      grid-template-columns: 265px 1fr;
+      grid-template-columns: 270px 1fr;
       gap: 22px;
       align-items: start;
     }
     .toc {
       position: sticky;
-      top: 84px;
+      top: calc(var(--header-h) + 16px);
       background: var(--surface);
       border: 1px solid var(--border);
       border-radius: 22px;
@@ -282,18 +344,18 @@
       box-shadow: var(--shadow);
     }
     .toc-title {
-      font-size: 0.82rem;
+      font-size: 0.8rem;
       font-weight: 800;
       text-transform: uppercase;
       letter-spacing: 0.05em;
       color: var(--cyan);
-      margin-bottom: 12px;
+      margin-bottom: 10px;
     }
     .toc a {
       display: block;
       padding: 7px 10px;
       border-radius: 10px;
-      font-size: 0.86rem;
+      font-size: 0.84rem;
       font-weight: 600;
       color: var(--muted);
       margin-bottom: 3px;
@@ -305,12 +367,13 @@
       text-decoration: none;
     }
 
-    /* Main Article Cards */
+    /* Section Cards with safe scroll offset under fixed header */
     .card {
+      scroll-margin-top: calc(var(--header-h) + 18px);
       background: var(--surface);
       border: 1px solid var(--border);
       border-radius: 24px;
-      padding: 26px 26px;
+      padding: 25px;
       margin-bottom: 18px;
       box-shadow: var(--shadow);
     }
@@ -330,17 +393,18 @@
       align-items: center;
       justify-content: center;
       font-weight: 800;
-      font-size: 0.86rem;
+      font-size: 0.84rem;
       flex-shrink: 0;
     }
     .card h2 {
-      font-size: 1.22rem;
+      font-size: 1.18rem;
       font-weight: 800;
       color: var(--ink);
+      line-height: 1.3;
     }
     .card p {
       color: var(--muted);
-      font-size: 0.95rem;
+      font-size: 0.94rem;
       margin-bottom: 12px;
     }
     .card ul {
@@ -349,56 +413,54 @@
     }
     .card li {
       color: var(--muted);
-      font-size: 0.94rem;
+      font-size: 0.93rem;
       margin-bottom: 7px;
     }
     .card li strong { color: var(--ink); }
 
-    /* Highlight Box */
     .callout {
       background: var(--surface-soft);
       border: 1px solid var(--border);
       border-inline-start: 4px solid var(--emerald);
       border-radius: 14px;
-      padding: 14px 16px;
+      padding: 13px 16px;
       margin-top: 10px;
       font-size: 0.9rem;
       color: var(--ink);
       font-weight: 600;
     }
 
-    /* Table */
+    /* Tables */
     .table-wrap { overflow-x: auto; margin-top: 10px; }
-    table {
-      width: 100%;
-      border-collapse: collapse;
-      font-size: 0.9rem;
-    }
-    th, td {
-      text-align: start;
-      padding: 12px 14px;
-      border-bottom: 1px solid var(--border);
-    }
-    th {
-      background: var(--surface-soft);
-      color: var(--ink);
-      font-weight: 800;
-    }
+    table { width: 100%; border-collapse: collapse; font-size: 0.89rem; }
+    th, td { text-align: start; padding: 11px 13px; border-bottom: 1px solid var(--border); }
+    th { background: var(--surface-soft); color: var(--ink); font-weight: 800; }
     td { color: var(--muted); }
     .status-ok {
       display: inline-block;
-      padding: 3px 10px;
+      padding: 3px 9px;
       border-radius: 8px;
       background: rgba(5, 150, 105, 0.14);
       color: var(--emerald);
       font-weight: 800;
-      font-size: 0.8rem;
+      font-size: 0.78rem;
     }
+
+    /* FAQ items */
+    .faq-item {
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 14px 16px;
+      margin-bottom: 10px;
+      background: var(--surface-soft);
+    }
+    .faq-q { font-weight: 800; color: var(--ink); font-size: 0.94rem; margin-bottom: 5px; }
+    .faq-a { color: var(--muted); font-size: 0.9rem; margin: 0 !important; }
 
     /* Social & Contact Cards */
     .social-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
       gap: 12px;
       margin-top: 14px;
     }
@@ -411,35 +473,55 @@
       background: var(--surface-soft);
       border: 1px solid var(--border);
       color: var(--ink);
-      transition: transform 0.16s ease, border-color 0.16s ease;
+      transition: transform 0.16s ease, border-color 0.16s ease, box-shadow 0.16s ease;
     }
     .social-card:hover {
       transform: translateY(-2px);
       border-color: var(--cyan);
+      box-shadow: 0 8px 22px rgba(8, 145, 178, 0.14);
       text-decoration: none;
     }
     .social-badge {
-      width: 40px;
-      height: 40px;
+      width: 42px;
+      height: 42px;
       border-radius: 12px;
       display: inline-flex;
       align-items: center;
       justify-content: center;
       color: #fff;
-      font-weight: 800;
-      font-size: 0.95rem;
       flex-shrink: 0;
     }
+    .social-badge svg { width: 21px; height: 21px; }
     .sb-mail { background: linear-gradient(135deg, #059669, #0891b2); }
     .sb-tg { background: linear-gradient(135deg, #0284c7, #2563eb); }
-    .sb-fb { background: linear-gradient(135deg, #1d4ed8, #1e40af); }
     .sb-yt { background: linear-gradient(135deg, #dc2626, #b91c1c); }
+    .sb-fb { background: linear-gradient(135deg, #1d4ed8, #1e40af); }
+    .sb-x { background: linear-gradient(135deg, #1e293b, #020617); }
     .sb-gh { background: linear-gradient(135deg, #334155, #0f172a); }
     .sb-hub { background: linear-gradient(135deg, #6d28d9, #2563eb); }
     .social-title { font-weight: 800; font-size: 0.9rem; color: var(--ink); line-height: 1.25; }
     .social-sub { font-size: 0.78rem; color: var(--muted); word-break: break-all; }
 
-    /* Footer */
+    .copy-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 14px;
+    }
+    .action-btn {
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--ink);
+      font-family: inherit;
+      font-size: 0.82rem;
+      font-weight: 700;
+      padding: 9px 14px;
+      border-radius: 12px;
+      cursor: pointer;
+      transition: all 0.18s ease;
+    }
+    .action-btn:hover { border-color: var(--emerald); color: var(--emerald); }
+
     footer {
       text-align: center;
       margin-top: 28px;
@@ -453,52 +535,55 @@
       .layout { grid-template-columns: 1fr; }
       .toc { position: static; }
       .hero-grid { grid-template-columns: 1fr; text-align: center; justify-items: center; }
-      .meta-strip { justify-content: center; }
-      .hero { padding: 26px 18px; }
-      .card { padding: 20px 18px; }
+      .meta-strip, .hero-lang-bar { justify-content: center; }
+      .hero { padding: 24px 16px 20px; }
+      .card { padding: 19px 16px; }
     }
     @media print {
-      .topbar, .toc { display: none !important; }
+      body { padding-top: 0; background: #fff; color: #000; }
+      .topbar, .toc, .hero-lang-bar, .copy-bar { display: none !important; }
       .layout { grid-template-columns: 1fr; }
-      body { background: #fff; color: #000; }
       .card, .kpi { box-shadow: none; break-inside: avoid; }
     }
   </style>
 </head>
 <body>
+  <!-- Fixed Single-Row Header: Qalbe Salim Logo & Title ALWAYS stay visible while scrolling -->
   <header class="topbar">
     <div class="topbar-inner">
-      <div class="brand">
-        <img src="https://i.postimg.cc/CKy77VYz/Qalbe-Salim.png" alt="Qalbe Salim Official Logo" />
-        <div>
-          <div class="brand-title" id="nav-brand">Qalbe Salim — ক্বালবে সালীম</div>
-          <div class="brand-sub" id="nav-sub">Official Privacy Policy · org.nayagram.qalbesalim</div>
+      <a class="brand" href="#top">
+        <img src="https://i.postimg.cc/CKy77VYz/Qalbe-Salim.png" alt="Qalbe Salim Logo" />
+        <div class="brand-text">
+          <div class="brand-title" id="nav-brand">𝐐𝐚𝐥𝐛𝐞 𝐒𝐚𝐥𝐢𝐦 · ক্বালবে সালীম</div>
+          <div class="brand-sub" id="nav-sub">100% Offline Privacy Center</div>
         </div>
-      </div>
+      </a>
 
-      <div class="controls">
-        <div class="lang-bar" role="group" aria-label="Language Switcher">
-          <button class="lang-btn active" data-lang="en">English</button>
-          <button class="lang-btn" data-lang="bn">বাংলা</button>
-          <button class="lang-btn" data-lang="ar">العربية</button>
-          <button class="lang-btn" data-lang="ur">اردو</button>
-          <button class="lang-btn" data-lang="hi">हिन्दी</button>
-          <button class="lang-btn" data-lang="id">Indonesia</button>
-          <button class="lang-btn" data-lang="tr">Türkçe</button>
-        </div>
-        <button class="icon-btn" id="theme-btn" title="Toggle Dark/Light Theme">🌙 Theme</button>
-        <button class="icon-btn" id="print-btn" title="Print or Save as PDF">🖨️ PDF</button>
+      <div class="nav-actions">
+        <select class="lang-select" id="lang-select" aria-label="Select Language">
+          <option value="en">EN · English</option>
+          <option value="bn">BN · বাংলা</option>
+          <option value="ar">AR · العربية</option>
+          <option value="ur">UR · اردو</option>
+          <option value="hi">HI · हिन्दी</option>
+          <option value="id">ID · Indonesia</option>
+          <option value="tr">TR · Türkçe</option>
+        </select>
+        <button class="icon-btn" id="theme-btn" title="Toggle Dark/Light Theme" aria-label="Toggle Theme">🌙</button>
+        <button class="icon-btn" id="print-btn" title="Print or Save PDF" aria-label="Print PDF">🖨️</button>
       </div>
     </div>
+    <div class="read-progress" id="read-progress"></div>
   </header>
 
-  <main class="container">
+  <main class="container" id="top">
     <section class="hero">
       <div class="hero-grid">
-        <img class="hero-logo" src="https://i.postimg.cc/CKy77VYz/Qalbe-Salim.png" alt="Qalbe Salim Logo" />
+        <img class="hero-logo" src="https://i.postimg.cc/CKy77VYz/Qalbe-Salim.png" alt="Qalbe Salim Official Logo" />
         <div>
-          <h1 id="hero-title">Qalbe Salim — Privacy Policy & Data Safety</h1>
-          <p id="hero-desc">Qalbe Salim is a 100% offline, privacy-first Islamic companion developed by NayaGram Platform. We do not declare Android INTERNET permission, do not collect personal data, do not show advertisements, and never track your worship or private spiritual diary.</p>
+          <div class="hero-kicker" id="hero-kicker">VERIFIED ZERO-DATA PRIVACY DISCLOSURE · NAYAGRAM PLATFORM</div>
+          <h1 id="hero-title">Qalbe Salim — Official Privacy Policy & Data Safety</h1>
+          <p id="hero-desc">Qalbe Salim (org.nayagram.qalbesalim) is a 100% offline, ad-free, open-source Islamic companion built by NayaGram Platform. The app intentionally omits the Android INTERNET permission—making remote data collection, analytics, and ad tracking technically impossible.</p>
           <div class="meta-strip">
             <span class="meta-chip" id="chip-pkg">Package: org.nayagram.qalbesalim</span>
             <span class="meta-chip" id="chip-off">100% Offline · Zero INTERNET Permission</span>
@@ -506,6 +591,16 @@
             <span class="meta-chip" id="chip-date">Effective: December 2026</span>
           </div>
         </div>
+      </div>
+
+      <div class="hero-lang-bar" role="group" aria-label="Quick Language Switcher">
+        <button class="lang-pill active" data-lang="en">English</button>
+        <button class="lang-pill" data-lang="bn">বাংলা</button>
+        <button class="lang-pill" data-lang="ar">العربية</button>
+        <button class="lang-pill" data-lang="ur">اردو</button>
+        <button class="lang-pill" data-lang="hi">हिन्दी</button>
+        <button class="lang-pill" data-lang="id">Bahasa Indonesia</button>
+        <button class="lang-pill" data-lang="tr">Türkçe</button>
       </div>
     </section>
 
@@ -522,58 +617,91 @@
 
     <section class="card" id="sec-contact">
       <div class="sec-head">
-        <span class="sec-num">10</span>
-        <h2 id="contact-title">Contact Support & Official NayaGram Platform Channels</h2>
+        <span class="sec-num">11</span>
+        <h2 id="contact-title">Official Support & Verified NayaGram Platform Social Channels</h2>
       </div>
-      <p id="contact-desc">If you have any questions about this Privacy Policy, data safety, or open-source verification for Qalbe Salim, please reach our official team directly via email or verified community channels:</p>
+      <p id="contact-desc">For privacy inquiries, Google Play Data Safety verification, or open-source audits for Qalbe Salim, contact our team via official email or verified NayaGram Platform channels:</p>
+
       <div class="social-grid">
         <a class="social-card" href="mailto:support.nayagram@gmail.com">
-          <span class="social-badge sb-mail">✉</span>
+          <span class="social-badge sb-mail">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+          </span>
           <div>
             <div class="social-title">Official Support Email</div>
             <div class="social-sub">support.nayagram@gmail.com</div>
           </div>
         </a>
-        <a class="social-card" href="https://t.me/NayaGramOfficial" target="_blank" rel="noopener noreferrer">
-          <span class="social-badge sb-tg">TG</span>
+
+        <a class="social-card" href="https://t.me/NayaGramPro" target="_blank" rel="noopener noreferrer">
+          <span class="social-badge sb-tg">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm4.64 6.8c-.15 1.58-.8 5.42-1.13 7.19-.14.75-.42 1-.68 1.03-.58.05-1.02-.38-1.58-.75-.88-.58-1.38-.94-2.23-1.5-.99-.65-.35-1.01.22-1.59.15-.15 2.71-2.48 2.76-2.69a.2.2 0 0 0-.05-.18c-.06-.05-.14-.03-.21-.02-.09.02-1.49.95-4.22 2.79-.4.27-.76.41-1.08.4-.36-.01-1.04-.2-1.55-.37-.63-.2-1.12-.31-1.08-.66.02-.18.27-.36.74-.55 2.92-1.27 4.86-2.11 5.83-2.51 2.78-1.16 3.35-1.36 3.73-1.36.08 0 .27.02.39.12.1.08.13.19.14.27-.01.06.01.24 0 .38z"/></svg>
+          </span>
           <div>
-            <div class="social-title">Telegram Official</div>
-            <div class="social-sub">@NayaGramOfficial</div>
+            <div class="social-title">Telegram Official Channel</div>
+            <div class="social-sub">t.me/NayaGramPro (@NayaGramPro)</div>
           </div>
         </a>
-        <a class="social-card" href="https://facebook.com/NayaGram" target="_blank" rel="noopener noreferrer">
-          <span class="social-badge sb-fb">f</span>
+
+        <a class="social-card" href="https://www.youtube.com/@NayaGramPro" target="_blank" rel="noopener noreferrer">
+          <span class="social-badge sb-yt">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+          </span>
           <div>
-            <div class="social-title">Facebook Page</div>
-            <div class="social-sub">facebook.com/NayaGram</div>
+            <div class="social-title">YouTube Official Channel</div>
+            <div class="social-sub">youtube.com/@NayaGramPro</div>
           </div>
         </a>
-        <a class="social-card" href="https://youtube.com/@NayaGramPlatform" target="_blank" rel="noopener noreferrer">
-          <span class="social-badge sb-yt">▶</span>
+
+        <a class="social-card" href="https://facebook.com/NayaGramPro" target="_blank" rel="noopener noreferrer">
+          <span class="social-badge sb-fb">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+          </span>
           <div>
-            <div class="social-title">YouTube Channel</div>
-            <div class="social-sub">@NayaGramPlatform</div>
+            <div class="social-title">Facebook Official Page</div>
+            <div class="social-sub">facebook.com/NayaGramPro</div>
           </div>
         </a>
+
+        <a class="social-card" href="https://x.com/NayaGramPro" target="_blank" rel="noopener noreferrer">
+          <span class="social-badge sb-x">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+          </span>
+          <div>
+            <div class="social-title">X (Twitter) Official</div>
+            <div class="social-sub">x.com/NayaGramPro</div>
+          </div>
+        </a>
+
         <a class="social-card" href="https://github.com/NayaGramPlatform/QalbeSalim" target="_blank" rel="noopener noreferrer">
-          <span class="social-badge sb-gh">GH</span>
+          <span class="social-badge sb-gh">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0 0 22 12.017C22 6.484 17.522 2 12 2z"/></svg>
+          </span>
           <div>
             <div class="social-title">Qalbe Salim Open Source</div>
             <div class="social-sub">github.com/NayaGramPlatform/QalbeSalim</div>
           </div>
         </a>
+
         <a class="social-card" href="https://nayagramplatform.github.io/PrivacyArticleCenter/" target="_blank" rel="noopener noreferrer">
-          <span class="social-badge sb-hub">NG</span>
+          <span class="social-badge sb-hub">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          </span>
           <div>
             <div class="social-title">NayaGram Privacy Center</div>
-            <div class="social-sub">NayaGram Platform Portal</div>
+            <div class="social-sub">PrivacyArticleCenter Portal</div>
           </div>
         </a>
+      </div>
+
+      <div class="copy-bar">
+        <button class="action-btn" id="copy-email-btn">📋 Copy Support Email (support.nayagram@gmail.com)</button>
+        <button class="action-btn" id="copy-url-btn">🔗 Copy Privacy Policy URL</button>
       </div>
     </section>
 
     <footer>
-      <p id="footer-copy">© 2026 NayaGram Platform — Qalbe Salim (ক্বালবে সালীম · قلب سليم). All rights reserved. Open-Source Privacy-First Islamic Initiative.</p>
+      <p id="footer-copy">© 2026 NayaGram Platform — 𝐐𝐚𝐥𝐛𝐞 𝐒𝐚𝐥𝐢𝐦 (ক্বালবে সালীম · قلب سليم). All rights reserved. 100% Offline Privacy-First Islamic Companion.</p>
     </footer>
   </main>
 
@@ -581,94 +709,107 @@
     const DATA = {
       en: {
         dir: 'ltr',
-        navBrand: 'Qalbe Salim — ক্বালবে সালীম',
-        navSub: 'Official Privacy Policy · org.nayagram.qalbesalim',
-        heroTitle: 'Qalbe Salim — Privacy Policy & Data Safety',
-        heroDesc: 'Qalbe Salim (org.nayagram.qalbesalim) is a 100% offline, ad-free, open-source Islamic companion built by NayaGram Platform. The app intentionally omits the Android INTERNET permission—making remote data collection, analytics, and ad tracking technically impossible.',
+        navBrand: '𝐐𝐚𝐥𝐛𝐞 𝐒𝐚𝐥𝐢𝐦 · ক্বালবে সালীম',
+        navSub: '100% Offline Privacy Center',
+        kicker: 'VERIFIED ZERO-DATA PRIVACY DISCLOSURE · NAYAGRAM PLATFORM',
+        heroTitle: 'Qalbe Salim — Official Privacy Policy & Data Safety',
+        heroDesc: 'Qalbe Salim (org.nayagram.qalbesalim) is a 100% offline, ad-free, open-source Islamic companion built by NayaGram Platform. The Android package intentionally omits the INTERNET permission—making remote data collection, behavioral analytics, and ad tracking technically impossible.',
         chips: ['Package: org.nayagram.qalbesalim', '100% Offline · Zero INTERNET Permission', 'Version: 3.4.5 QS', 'Effective: December 2026'],
         tocHeading: 'Table of Contents',
         kpis: [
-          ['Data Collected', 'Zero (0 Bytes)', 'No name, email, phone, IP address, or usage telemetry is ever collected.'],
-          ['Network Access', '100% Offline', 'No android.permission.INTERNET declared in AndroidManifest.xml.'],
-          ['Third-Party SDKs', 'None (Zero Ads)', 'No AdMob, Firebase Analytics, Facebook SDK, or third-party trackers.'],
-          ['Local Security', 'PIN + FLAG_SECURE', 'Private diary stays sandboxed on your device with optional biometric lock.']
+          ['Data Collected', 'Zero (0 Bytes)', 'No name, email, phone, IP address, GPS location, or telemetry is ever collected.'],
+          ['Network Access', '100% Offline', 'android.permission.INTERNET is strictly excluded from AndroidManifest.xml.'],
+          ['Third-Party SDKs', 'None (Zero Ads)', 'No AdMob, Firebase Analytics, Meta SDK, crash trackers, or ad networks.'],
+          ['Local Security', 'PIN + FLAG_SECURE', 'Private diary stays sandboxed on your phone with SHA-256 PIN & screenshot block.']
         ],
-        contactTitle: 'Contact Support & Official NayaGram Platform Channels',
-        contactDesc: 'Have questions about Qalbe Salim privacy, Google Play Data Safety compliance, or open-source audits? Reach NayaGram Platform directly via our official support email or verified channels:',
-        footer: '© 2026 NayaGram Platform — Qalbe Salim (ক্বালবে সালীম · قلب سليم). 100% Offline Privacy-First Islamic Companion.',
+        contactTitle: 'Official Support & Verified NayaGram Platform Social Channels',
+        contactDesc: 'For privacy questions, Google Play Data Safety verification, or open-source audits for Qalbe Salim, contact NayaGram Platform directly via email (24–48h response) or verified channels:',
+        footer: '© 2026 NayaGram Platform — 𝐐𝐚𝐥𝐛𝐞 𝐒𝐚𝐥𝐢𝐦 (ক্বালবে সালীম · قلب سليم). 100% Offline Privacy-First Islamic Companion.',
         sections: [
           {
             id: 'sec-1', num: '01', title: 'Overview & 100% Offline Architecture',
             body: [
-              'Qalbe Salim ("Peaceful Heart") is designed to protect your worship, reflection, and family Islamic learning with complete digital dignity. Unlike cloud-connected apps, Qalbe Salim operates 100% offline directly on your Android device.',
-              'We enforce an automated build-time privacy check verifying that <strong>android.permission.INTERNET</strong> is never declared in the Android manifest. Consequently, Qalbe Salim cannot transmit any information over Wi-Fi or mobile data.'
+              'Qalbe Salim ("Peaceful Heart") is engineered to protect your daily worship, Quran & Sahih Hadith reading, Tasbih, Qibla direction, and Islamic family knowledge with complete digital dignity. Unlike cloud-connected apps, Qalbe Salim runs 100% offline directly on your Android device.',
+              'Before every release build, an automated integrity engine inspects <strong>AndroidManifest.xml</strong> and blocks compilation if <strong>android.permission.INTERNET</strong> is ever detected. Because the Android OS enforces permissions at the kernel level, Qalbe Salim cannot transmit any data over Wi-Fi or mobile networks.'
             ],
-            callout: 'Verified Guarantee: Your prayers, Tasbih counts, Duas, and Private Spiritual Diary never leave your device.'
+            callout: 'Verified Architectural Guarantee: Your prayers, Tasbih counts, Duas, and Private Spiritual Diary never leave your handset.'
           },
           {
             id: 'sec-2', num: '02', title: 'Information We Do NOT Collect',
-            body: ['Qalbe Salim collects <strong>zero</strong> personal or non-personal user data. Specifically, we never collect, store on external servers, sell, or share:'],
+            body: ['Qalbe Salim collects <strong>zero</strong> personal, sensitive, financial, or telemetry data. Specifically, we never collect, transmit, sell, rent, or store on external servers:'],
             list: [
-              '<strong>Personal Identifiers:</strong> No accounts, login credentials, names, email addresses, or phone numbers.',
-              '<strong>Location / GPS Data:</strong> Qibla direction is calculated mathematically on-device using preloaded offline city coordinates and your device compass sensor.',
-              '<strong>Analytics & Crash Trackers:</strong> Zero advertising IDs, behavioral profiling, telemetry, or remote crash-logging SDKs.',
-              '<strong>Diary & Ibadah Records:</strong> All Namaz logs, Zikr progress, and personal reflections remain strictly local.'
+              '<strong>Personal Identifiers:</strong> No user registration, login, names, emails, phone numbers, or Advertising IDs.',
+              '<strong>Location & GPS History:</strong> Qibla direction is computed mathematically offline using bundled city coordinates and local compass sensors—your coordinates are never recorded or uploaded.',
+              '<strong>Usage Analytics & Crash Telemetry:</strong> Zero behavioral tracking, zero session recording, zero third-party SDKs.',
+              '<strong>Worship & Private Diary Records:</strong> Namaz logs, Zikr progress, and personal spiritual entries live exclusively in local device storage.'
             ]
           },
           {
             id: 'sec-3', num: '03', title: 'Google Play Data Safety Declaration Summary',
-            body: ['This summary mirrors our official Google Play Console Data Safety disclosure for <strong>org.nayagram.qalbesalim</strong>:'],
+            body: ['This table corresponds directly to our official Google Play Console Data Safety disclosure for <strong>org.nayagram.qalbesalim</strong>:'],
             table: {
-              headers: ['Data Safety Category', 'Status', 'Technical Explanation'],
+              headers: ['Google Play Data Safety Area', 'Status', 'Technical Verification'],
               rows: [
-                ['Data collected by developer', 'No Data Collected', 'App has zero internet access and zero backend servers.'],
-                ['Data shared with third parties', 'No Data Shared', 'Zero third-party advertising, analytics, or social SDKs.'],
-                ['On-device local persistence', 'Sandboxed Local Only', 'Stored privately inside Android app SharedPreferences.'],
-                ['Data deletion control', 'Instant by User', 'Clear app data or uninstall to permanently erase all local records.']
+                ['Data collected by developer', 'No Data Collected', 'No INTERNET permission and zero backend servers.'],
+                ['Data shared with third parties', 'No Data Shared', 'Zero advertising, analytics, or external SDKs.'],
+                ['On-device persistence', 'Local Sandbox Only', 'Stored privately inside Android app SharedPreferences.'],
+                ['Backup exposure', 'Disabled (allowBackup=false)', 'Android cloud auto-backup is disabled to protect diary privacy.'],
+                ['Data deletion control', 'Instant by User', 'Clear App Data or Uninstall permanently wipes all records.']
               ]
             }
           },
           {
-            id: 'sec-4', num: '04', title: 'Device Permissions & Local-Only Purpose',
-            body: ['Qalbe Salim requests only minimal, transparent hardware permissions required for core offline features:'],
-            list: [
-              '<strong>VIBRATE:</strong> Provides gentle tactile haptic feedback during Tasbih counting, Qibla alignment lock, and Taqwa Shield exercises.',
-              '<strong>USE_BIOMETRIC (Optional):</strong> Allows you to lock your Private Spiritual Diary using your phone’s built-in fingerprint/face unlock. Biometric verification is handled exclusively by the Android OS; Qalbe Salim never sees biometric data.',
-              '<strong>POST_NOTIFICATIONS (Optional, Android 13+):</strong> Displays optional local-only Namaz & Zikr reminders triggered strictly on your device.',
-              '<strong>Magnetometer & Orientation Sensors:</strong> Powers the offline Qibla Compass in real time without storing or transmitting sensor readings.'
+            id: 'sec-4', num: '04', title: 'Device Permissions & Local-Only Hardware Access',
+            body: ['Qalbe Salim requests only minimal, transparent permissions strictly for offline on-device functionality:'],
+            table: {
+              headers: ['Permission / Sensor', 'Requirement', 'Exact Offline Purpose'],
+              rows: [
+                ['VIBRATE', 'Standard', 'Gentle haptic pulse for Tasbih beads, Qibla alignment lock, and Taqwa Shield.'],
+                ['USE_BIOMETRIC', 'Optional', 'OS-managed fingerprint/face unlock for your Private Spiritual Diary. Biometrics are never read by the app.'],
+                ['POST_NOTIFICATIONS', 'Optional (Android 13+)', 'Displays optional local-only Namaz & Zikr reminders triggered strictly on-device.'],
+                ['Compass / Rotation Sensors', 'Hardware Only', 'Calculates live Qibla heading in real time without logging or sharing sensor output.']
+              ]
+            }
+          },
+          {
+            id: 'sec-5', num: '05', title: 'Local Storage, SHA-256 PIN Lock & FLAG_SECURE Protection',
+            body: [
+              'All preferences (dark/light mode, tactile click sound toggle, Namaz checkboxes, Tasbih counts, and Private Diary notes) remain strictly inside Android’s private app sandbox with <strong>android:allowBackup="false"</strong>.',
+              'If you activate App Lock, your PIN is hashed locally using one-way <strong>SHA-256</strong> cryptography—never stored in plain text. Additionally, Qalbe Salim provides native Android <strong>FLAG_SECURE</strong> protection to block unauthorized screenshots and screen recording of your private diary.'
             ]
           },
           {
-            id: 'sec-5', num: '05', title: 'Local Storage, PIN Lock & Screen Protection',
+            id: 'sec-6', num: '06', title: 'Offline Islamic Library & Cryptographic Content Integrity',
             body: [
-              'Your Namaz tracker, Tasbih counters, theme preference, sound preference, and Private Diary notes are stored exclusively inside your device’s private app sandbox.',
-              'When you enable App Lock, your chosen PIN is stored locally as a one-way cryptographic <strong>SHA-256 hash</strong>—never in plain text. Additionally, Qalbe Salim supports Android’s native <strong>FLAG_SECURE</strong> screen protection to prevent unauthorized screenshots or screen recording of your private diary.'
+              'All Quranic verses, Sahih Hadiths, 99 Names of Allah (Asmaul Husna), Masnoon Duas, 44 Islamic Baby Names with naming rules, Pre/Post-Birth Sunnah guides, and respectful Halal Marital guidance (grounded in Quran, Sahih Hadith, and modern medical science) are compiled directly inside the offline app binary with SHA-256 integrity verification—zero web fetches and zero external font servers.'
             ]
           },
           {
-            id: 'sec-6', num: '06', title: 'Offline Islamic Content & Family Knowledge',
+            id: 'sec-7', num: '07', title: 'Children’s Privacy & Family Safety (COPPA / GDPR-K)',
             body: [
-              'All Quranic verses, Sahih Hadiths, 99 Names of Allah (Asmaul Husna), Masnoon Duas, Islamic Baby Names, Pre/Post-Birth Sunnah guides, and respectful Halal Marital guidance are bundled locally inside the app package with cryptographic SHA-256 integrity checks—requiring zero web requests or external font downloads.'
+              'Qalbe Salim is completely ad-free, offline, and free from external chat feeds, social links, or in-app purchases. Because zero personal data is collected from users of any age, Qalbe Salim naturally satisfies COPPA (Children’s Online Privacy Protection Act), GDPR-K, and Google Play Families privacy standards.'
             ]
           },
           {
-            id: 'sec-7', num: '07', title: 'Children’s Privacy & Family Safety',
+            id: 'sec-8', num: '08', title: 'Global User Rights & Permanent Local Data Deletion',
             body: [
-              'Qalbe Salim is completely ad-free, offline, and free from external links or social chat feeds. Because the app collects zero personal information from any user, it fully complies with COPPA (Children’s Online Privacy Protection Act), GDPR-K, and Google Play Families privacy expectations.'
+              'Under GDPR (EU), CCPA/CPRA (California), UK GDPR, and international privacy principles, you hold 100% sovereign control over your data:',
+              'Because NayaGram Platform operates no servers for Qalbe Salim, you can permanently erase 100% of your local records instantly at any time via <strong>Android Settings → Apps → Qalbe Salim → Storage & Cache → Clear Storage / Clear Data</strong>, or simply by uninstalling the app.'
             ]
           },
           {
-            id: 'sec-8', num: '08', title: 'Your Rights & Permanent Data Deletion',
-            body: [
-              'Under GDPR, CCPA, and global privacy standards, you maintain 100% ownership and physical control over your local records:',
-              'Because no data exists on any NayaGram server, you can permanently delete all local entries at any moment by clearing app storage in Android Settings → Apps → Qalbe Salim → Storage → Clear Data, or by uninstalling the application.'
+            id: 'sec-9', num: '09', title: 'Frequently Asked Privacy Questions (FAQ)',
+            faq: [
+              ['Does Qalbe Salim work in Airplane Mode?', 'Yes! Every single feature—Quran, Hadith, 99 Names, Qibla Compass, Tasbih, Click Sounds, Baby Names, Family Guide, and Private Diary—works 100% in Airplane Mode.'],
+              ['Why does Qibla Compass not ask for GPS permission?', 'To maximize privacy, Qalbe Salim includes offline coordinates for major cities and calculates the exact spherical bearing to the Kaaba locally on your phone.'],
+              ['Can NayaGram Platform recover my Private Diary or forgotten PIN?', 'No. Because nothing is ever uploaded to any server, NayaGram Platform cannot access your diary or reset your PIN remotely.']
             ]
           },
           {
-            id: 'sec-9', num: '09', title: 'Open-Source Transparency & Policy Updates',
+            id: 'sec-10', num: '10', title: 'Open-Source Verification & Policy Updates',
             body: [
-              'Qalbe Salim is developed openly by NayaGram Platform so anyone can independently audit our zero-internet manifest and native engine at <strong>github.com/NayaGramPlatform/QalbeSalim</strong>.',
-              'If we ever update this Privacy Policy, the revised version and effective date will be published directly on this official page prior to release.'
+              'Anyone—including security researchers, developers, and Google Play reviewers—can publicly inspect our source code, build scripts, and zero-internet AndroidManifest at <strong>github.com/NayaGramPlatform/QalbeSalim</strong>.',
+              'If this Privacy Policy is ever updated, the revised version and effective date will be posted transparently on this official URL before releasing any app update.'
             ]
           }
         ]
@@ -676,49 +817,51 @@
 
       bn: {
         dir: 'ltr',
-        navBrand: 'ক্বালবে সালীম — Qalbe Salim',
-        navSub: 'অফিসিয়াল প্রাইভেসি পলিসি · org.nayagram.qalbesalim',
-        heroTitle: 'ক্বালবে সালীম — প্রাইভেসি পলিসি ও ডেটা নিরাপত্তা নীতিমালা',
-        heroDesc: 'ক্বালবে সালীম (org.nayagram.qalbesalim) হলো NayaGram Platform নির্মিত ১০০% অফলাইন, বিজ্ঞাপনমুক্ত ও ওপেন-সোর্স ইসলামি অ্যাপ। এই অ্যাপে কোনো INTERNET পারমিশন রাখা হয়নি—ফলে ব্যবহারকারীর কোনো তথ্য সংগ্রহ, ট্র্যাকিং বা সার্ভারে পাঠানো প্রযুক্তিগতভাবেই সম্পূর্ণ অসম্ভব।',
-        chips: ['প্যাকেজ: org.nayagram.qalbesalim', '১০০% অফলাইন · কোনো ইন্টারনেট পারমিশন নেই', 'ভার্সন: 3.4.5 QS', 'কার্যকর: ডিসেম্বর ২০২৬'],
+        navBrand: '𝐐𝐚𝐥𝐛𝐞 𝐒𝐚𝐥𝐢𝐦 · ক্বালবে সালীম',
+        navSub: '১০০% অফলাইন প্রাইভেসি সেন্টার',
+        kicker: 'ভেরিফায়েড জিরো-ডেটা প্রাইভেসি ডিসক্লোজার · NAYAGRAM PLATFORM',
+        heroTitle: 'ক্বালবে সালীম — অফিসিয়াল প্রাইভেসি পলিসি ও ডেটা নিরাপত্তা',
+        heroDesc: 'ক্বালবে সালীম (org.nayagram.qalbesalim) হলো NayaGram Platform নির্মিত ১০০% অফলাইন, বিজ্ঞাপনমুক্ত ও ওপেন-সোর্স ইসলামি অ্যাপ। এই অ্যাপে Android INTERNET পারমিশন রাখা হয়নি—ফলে কোনো ব্যক্তিগত তথ্য সংগ্রহ, ট্র্যাকিং বা সার্ভারে পাঠানো প্রযুক্তিগতভাবেই সম্পূর্ণ অসম্ভব।',
+        chips: ['প্যাকেজ: org.nayagram.qalbesalim', '১০০% অফলাইন · শূন্য INTERNET পারমিশন', 'ভার্সন: 3.4.5 QS', 'কার্যকর: ডিসেম্বর ২০২৬'],
         tocHeading: 'সূচিপত্র',
         kpis: [
-          ['তথ্য সংগ্রহ', 'শূন্য (০ বাইট)', 'আপনার নাম, ইমেইল, ফোন নম্বর, আইপি বা কোনো ব্যবহার তথ্য সংগ্রহ করা হয় না।'],
+          ['তথ্য সংগ্রহ', 'শূন্য (০ বাইট)', 'আপনার নাম, ইমেইল, ফোন, আইপি বা লোকেশন কখনোই সংগ্রহ করা হয় না।'],
           ['নেটওয়ার্ক অ্যাক্সেস', '১০০% অফলাইন', 'AndroidManifest.xml-এ android.permission.INTERNET সম্পূর্ণ নিষিদ্ধ।'],
-          ['বিজ্ঞাপন ও ট্র্যাকার', 'সম্পূর্ণ মুক্ত', 'কোনো AdMob, Analytics, বা থার্ড-পার্টি ট্র্যাকিং SDK নেই।'],
-          ['লোকাল সুরক্ষা', 'PIN + FLAG_SECURE', 'ব্যক্তিগত ডায়েরি ও ইবাদত রেকর্ড শুধু আপনার ফোনেই সুরক্ষিত থাকে।']
+          ['বিজ্ঞাপন ও ট্র্যাকার', 'সম্পূর্ণ মুক্ত', 'কোনো AdMob, Analytics বা থার্ড-পার্টি ট্র্যাকিং SDK নেই।'],
+          ['লোকাল সুরক্ষা', 'PIN + FLAG_SECURE', 'ব্যক্তিগত ডায়েরি শুধু আপনার ফোনেই SHA-256 পিন ও স্ক্রিনশট লকে সুরক্ষিত।']
         ],
-        contactTitle: 'যোগাযোগ ও NayaGram Platform-এর অফিসিয়াল মাধ্যমসমূহ',
-        contactDesc: 'ক্বালবে সালীম অ্যাপের প্রাইভেসি, প্লে স্টোর ডেটা সেফটি বা ওপেন-সোর্স কোড সম্পর্কে যেকোনো প্রশ্ন বা পরামর্শের জন্য নিচের অফিসিয়াল ইমেইল ও সোশ্যাল মিডিয়ায় যোগাযোগ করুন:',
-        footer: '© ২০২৬ NayaGram Platform — ক্বালবে সালীম (Qalbe Salim · قلب سليم)। ১০০% অফলাইন, গোপনীয়তা-সুরক্ষিত ইসলামি উদ্যোগ।',
+        contactTitle: 'অফিসিয়াল সাপোর্ট ও ভেরিফায়েড NayaGram Platform সোশ্যাল মিডিয়া',
+        contactDesc: 'ক্বালবে সালীম-এর প্রাইভেসি, প্লে স্টোর ডেটা সেফটি বা ওপেন-সোর্স কোড নিয়ে যেকোনো প্রশ্ন বা পরামর্শের জন্য আমাদের অফিসিয়াল ইমেইল (২৪–৪৮ ঘণ্টার মধ্যে উত্তর) অথবা ভেরিফায়েড চ্যানেলে যোগাযোগ করুন:',
+        footer: '© ২০২৬ NayaGram Platform — 𝐐𝐚𝐥𝐛𝐞 𝐒𝐚𝐥𝐢𝐦 (ক্বালবে সালীম · قلب سليم)। ১০০% অফলাইন, গোপনীয়তা-সুরক্ষিত ইসলামি উদ্যোগ।',
         sections: [
           {
             id: 'sec-1', num: '০১', title: 'পরিচিতি ও ১০০% অফলাইন নিরাপত্তা কাঠামো',
             body: [
-              '<strong>ক্বালবে সালীম (প্রশান্ত হৃদয়ের সঙ্গী)</strong> আপনার দৈনন্দিন ইবাদত, কোরআন-হাদিস পাঠ, তাসবিহ, কিবলা নির্ণয় এবং ইসলামি পারিবারিক শিক্ষার জন্য নির্মিত একটি সম্পূর্ণ অফলাইন অ্যাপ।',
-              'অ্যাপটি বিল্ড করার সময় স্বয়ংক্রিয়ভাবে যাচাই করা হয় যে <strong>android.permission.INTERNET</strong> পারমিশনটি অনুপস্থিত। ফলে ওয়াইফাই বা মোবাইল ডেটা চালু থাকলেও অ্যাপটি কোনো ডেটা ইন্টারনেটে পাঠাতে পারে না।'
+              '<strong>ক্বালবে সালীম (প্রশান্ত হৃদয়ের সঙ্গী)</strong> আপনার দৈনন্দিন নামাজ, কোরআন-হাদিস পাঠ, তাসবিহ, কিবলা নির্ণয় এবং ইসলামি পারিবারিক শিক্ষার জন্য নির্মিত একটি ১০০% অফলাইন অ্যাপ।',
+              'প্রতিটি বিল্ডের আগে স্বয়ংক্রিয়ভাবে যাচাই করা হয় যে <strong>AndroidManifest.xml</strong>-এ <strong>android.permission.INTERNET</strong> অনুপস্থিত। ফলে ওয়াইফাই বা মোবাইল ডেটা চালু থাকলেও অ্যাপটি ইন্টারনেটে কোনো তথ্য পাঠাতে পারে না।'
             ],
             callout: 'নিশ্চিত অঙ্গীকার: আপনার নামাজ রেকর্ড, তাসবিহ গণনা, দোয়া ও গোপন ডায়েরির একটি অক্ষরও আপনার ফোনের বাইরে যায় না।'
           },
           {
             id: 'sec-2', num: '০২', title: 'আমরা যেসব তথ্য কখনোই সংগ্রহ করি না',
-            body: ['ক্বালবে সালীম ব্যবহারকারীর কোনো ব্যক্তিগত বা অ-ব্যক্তিগত ডেটা সংগ্রহ, সংরক্ষণ বা বিক্রি করে না:'],
+            body: ['ক্বালবে সালীম ব্যবহারকারীর কোনো ব্যক্তিগত, আর্থিক বা ডিভাইস ডেটা সংগ্রহ, সংরক্ষণ বা বিক্রি করে না:'],
             list: [
-              '<strong>ব্যক্তিগত পরিচয়:</strong> কোনো অ্যাকাউন্ট লগইন, নাম, ইমেইল, ফোন নম্বর বা ডিভাইস আইডি নেওয়া হয় না।',
-              '<strong>লোকেশন বা জিপিএস:</strong> কিবলা কম্পাস ফোনের নিজস্ব সেন্সর ও অফলাইন শহরের তালিকা দিয়ে কাজ করে—কোনো জিপিএস লোকেশন সংগ্রহ বা আপলোড করা হয় না।',
-              '<strong>বিজ্ঞাপন ও অ্যানালিটিক্স:</strong> কোনো অ্যাড আইডি, কুকি, ইউজার প্রোফাইলিং বা রিমোট ট্র্যাকার নেই।',
-              '<strong>ব্যক্তিগত ডায়েরি ও আমল:</strong> আপনার সব আমল ও ডায়েরি কেবল আপনার নিজের ডিভাইসেই থাকে।'
+              '<strong>ব্যক্তিগত পরিচয়:</strong> কোনো অ্যাকাউন্ট লগইন, নাম, ইমেইল, ফোন নম্বর বা অ্যাড আইডি নেওয়া হয় না।',
+              '<strong>লোকেশন বা জিপিএস:</strong> কিবলা কম্পাস ফোনের নিজস্ব সেন্সর ও অফলাইন শহরের তালিকা দিয়ে কাজ করে—কোনো জিপিএস লোকেশন সংগ্রহ বা আপলোড হয় না।',
+              '<strong>বিজ্ঞাপন ও অ্যানালিটিক্স:</strong> কোনো অ্যাড নেটওয়ার্ক, কুকি বা থার্ড-পার্টি ট্র্যাকার নেই।',
+              '<strong>ব্যক্তিগত ডায়েরি ও ইবাদত:</strong> আপনার সব আমল ও ডায়েরি কেবল আপনার নিজের ডিভাইসেই থাকে।'
             ]
           },
           {
             id: 'sec-3', num: '০৩', title: 'Google Play Data Safety ঘোষণা সারসংক্ষেপ',
-            body: ['Google Play Console-এর Data Safety ফর্মের সাথে শতভাগ সামঞ্জস্যপূর্ণ স্বচ্ছ বিবরণ:'],
+            body: ['Google Play Console-এর Data Safety ফর্মের সাথে শতভাগ সামঞ্জস্যপূর্ণ স্বচ্ছ বিবরণ (<strong>org.nayagram.qalbesalim</strong>):'],
             table: {
               headers: ['ডেটা সেফটি বিভাগ', 'অবস্থা', 'ব্যাখ্যা'],
               rows: [
                 ['ডেভেলপার কর্তৃক সংগৃহীত ডেটা', 'কোনো ডেটা নয়', 'অ্যাপে কোনো ইন্টারনেট পারমিশন বা সার্ভার নেই।'],
                 ['তৃতীয় পক্ষের সাথে ডেটা শেয়ার', 'সম্পূর্ণ শূন্য', 'কোনো অ্যাড নেটওয়ার্ক বা থার্ড-পার্টি SDK ব্যবহৃত হয়নি।'],
                 ['তথ্য সংরক্ষণের স্থান', 'শুধুমাত্র আপনার ফোনে', 'Android-এর নিরাপদ অ্যাপ স্যান্ডবক্সে লোকালভাবে সংরক্ষিত।'],
+                ['ক্লাউড অটো-ব্যাকআপ', 'বন্ধ (allowBackup=false)', 'গোপন ডায়েরির নিরাপত্তায় ক্লাউড ব্যাকআপ বন্ধ রাখা হয়েছে।'],
                 ['তথ্য মুছে ফেলার অধিকার', 'তাৎক্ষণিক নিয়ন্ত্রণ', 'Clear Data বা Uninstall করলেই সব ডেটা স্থায়ীভাবে মুছে যায়।']
               ]
             }
@@ -726,42 +869,53 @@
           {
             id: 'sec-4', num: '০৪', title: 'ডিভাইস পারমিশন ও শুধুমাত্র অফলাইন ব্যবহার',
             body: ['অ্যাপের প্রয়োজনীয় অফলাইন ফিচার চালানোর জন্য কেবল সীমিত ও নিরাপদ হার্ডওয়্যার পারমিশন ব্যবহৃত হয়:'],
-            list: [
-              '<strong>VIBRATE:</strong> তাসবিহ গণনা, কিবলা সঠিক দিকে মিললে এবং তাকওয়া শিল্ডের সময় মৃদু হ্যাপটিক ভাইব্রেশনের জন্য।',
-              '<strong>USE_BIOMETRIC (ঐচ্ছিক):</strong> গোপন ডায়েরিতে ফোনের ফিঙ্গারপ্রিন্ট বা ফেস লক ব্যবহারের জন্য। বায়োমেট্রিক যাচাই সম্পূর্ণ অ্যান্ড্রয়েড সিস্টেম করে—অ্যাপ কোনো বায়োমেট্রিক তথ্য দেখে না।',
-              '<strong>POST_NOTIFICATIONS (ঐচ্ছিক, Android 13+):</strong> শুধুমাত্র আপনার ফোনেই লোকাল নামাজ ও জিকির রিমাইন্ডার দেখানোর জন্য।',
-              '<strong>কম্পাস ও ম্যাগনেটোমিটার সেন্সর:</strong> অফলাইনে লাইভ কিবলা দিক নির্ণয়ের জন্য (কোনো ডেটা সংরক্ষণ বা শেয়ার করা হয় না)।'
-            ]
+            table: {
+              headers: ['পারমিশন / সেন্সর', 'ধরন', 'অফলাইন ব্যবহারের কারণ'],
+              rows: [
+                ['VIBRATE', 'সাধারণ', 'তাসবিহ, কিবলা সঠিক দিকে মিললে ও তাকওয়া শিল্ডে মৃদু ভাইব্রেশনের জন্য।'],
+                ['USE_BIOMETRIC', 'ঐচ্ছিক', 'গোপন ডায়েরিতে ফোনের ফিঙ্গারপ্রিন্ট/ফেস লকের জন্য (অ্যাপ কোনো বায়োমেট্রিক ডেটা দেখে না)।'],
+                ['POST_NOTIFICATIONS', 'ঐচ্ছিক (Android 13+)', 'শুধুমাত্র আপনার ফোনে লোকাল নামাজ ও জিকির রিমাইন্ডার দেখানোর জন্য।'],
+                ['কম্পাস ও রোটেশন সেন্সর', 'হার্ডওয়্যার', 'অফলাইনে লাইভ কিবলা দিক নির্ণয়ের জন্য (কোনো ডেটা সংরক্ষণ বা শেয়ার হয় না)।']
+              ]
+            }
           },
           {
-            id: 'sec-5', num: '০৫', title: 'লোকাল স্টোরেজ, পিন লক ও স্ক্রিন সুরক্ষা (FLAG_SECURE)',
+            id: 'sec-5', num: '০৫', title: 'লোকাল স্টোরেজ, SHA-256 পিন লক ও FLAG_SECURE',
             body: [
-              'আপনার নামাজ ট্র্যাকার, তাসবিহ, সাউন্ড/থিম সেটিংস এবং গোপন ডায়েরির লেখাগুলো শুধু আপনার ফোনের প্রাইভেট স্টোরেজে সংরক্ষিত থাকে।',
-              'অ্যাপ লক চালু করলে আপনার পিন নম্বর <strong>SHA-256 ক্রিপ্টোগ্রাফিক হ্যাশ</strong> আকারে লোকালি সংরক্ষিত হয়। পাশাপাশি গোপন ডায়েরির স্ক্রিনশট বা স্ক্রিন রেকর্ডিং প্রতিরোধ করতে অ্যান্ড্রয়েডের <strong>FLAG_SECURE</strong> সুরক্ষা যুক্ত রয়েছে।'
+              'আপনার নামাজ ট্র্যাকার, তাসবিহ, ক্লিক সাউন্ড/থিম সেটিংস এবং গোপন ডায়েরির লেখাগুলো শুধু আপনার ফোনের প্রাইভেট স্টোরেজে থাকে এবং <strong>allowBackup="false"</strong> দিয়ে সুরক্ষিত।',
+              'অ্যাপ লক চালু করলে আপনার পিন নম্বর <strong>SHA-256 ক্রিপ্টোগ্রাফিক হ্যাশ</strong> আকারে সংরক্ষিত হয়। পাশাপাশি গোপন ডায়েরির স্ক্রিনশট বা স্ক্রিন রেকর্ডিং ঠেকাতে <strong>FLAG_SECURE</strong> সুরক্ষা যুক্ত আছে।'
             ]
           },
           {
             id: 'sec-6', num: '০৬', title: 'অফলাইন ইসলামি জ্ঞানভাণ্ডার ও পারিবারিক নির্দেশনা',
             body: [
-              'পবিত্র কোরআনের আয়াত, সহিহ হাদিস, আল্লাহর ৯৯ নাম, মাসনুন দোয়া, সন্তানের অর্থবহ ইসলামি নাম, জন্মের আগে-পরে করণীয় এবং কোরআন-হাদিস ও আধুনিক বিজ্ঞানের আলোকে শালীন পারিবারিক নির্দেশনাসমূহ অ্যাপের ভেতরেই ১০০% অফলাইনে সংযুক্ত রয়েছে।'
+              'পবিত্র কোরআনের আয়াত, সহিহ হাদিস, আল্লাহর ৯৯ নাম, মাসনুন দোয়া, সন্তানের ৪৪টি অর্থবহ ইসলামি নাম ও নাম রাখার নিয়ম, জন্মের আগে-পরে করণীয় এবং কোরআন-হাদিস ও আধুনিক বিজ্ঞানের আলোকে শালীন পারিবারিক নির্দেশনা ১০০% অফলাইনে অ্যাপের ভেতরেই সংযুক্ত রয়েছে।'
             ]
           },
           {
-            id: 'sec-7', num: '০৭', title: 'শিশুদের গোপনীয়তা ও পারিবারিক নিরাপত্তা',
+            id: 'sec-7', num: '০৭', title: 'শিশুদের গোপনীয়তা ও পারিবারিক নিরাপত্তা (COPPA)',
             body: [
-              'ক্বালবে সালীম সম্পূর্ণ বিজ্ঞাপনমুক্ত, নিরাপদ এবং সব বয়সের মুসলিম পরিবারের জন্য উপযোগী। যেহেতু অ্যাপটি কোনো বয়সের ব্যবহারকারীর কাছ থেকেই কোনো ব্যক্তিগত তথ্য সংগ্রহ করে না, তাই এটি COPPA ও Google Play Families নীতিমালার সাথে সম্পূর্ণ সামঞ্জস্যপূর্ণ।'
+              'ক্বালবে সালীম সম্পূর্ণ বিজ্ঞাপনমুক্ত, অফলাইন এবং সব বয়সের মুসলিম পরিবারের জন্য নিরাপদ। কোনো বয়সের ব্যবহারকারীর ব্যক্তিগত তথ্য সংগ্রহ করা হয় না বলে এটি COPPA ও Google Play Families নীতিমালার সাথে সম্পূর্ণ সামঞ্জস্যপূর্ণ।'
             ]
           },
           {
-            id: 'sec-8', num: '০৮', title: 'ব্যবহারকারীর অধিকার ও ডেটা মুছে ফেলার পদ্ধতি',
+            id: 'sec-8', num: '০৮', title: 'ব্যবহারকারীর অধিকার ও ডেটা স্থায়ীভাবে মুছে ফেলা',
             body: [
-              'আপনার ডেটার শতভাগ মালিকানা আপনার নিজের কাছেই থাকে। কোনো সার্ভারে কোনো তথ্য না থাকায় আপনি যেকোনো সময় ফোনের <strong>Settings → Apps → Qalbe Salim → Storage → Clear Data</strong> থেকে অথবা অ্যাপটি আনইনস্টল করে সব লোকাল তথ্য স্থায়ীভাবে মুছে ফেলতে পারেন।'
+              'আপনার সব তথ্যের শতভাগ মালিকানা আপনার নিজের। যেহেতু কোনো সার্ভারে কোনো ডেটা রাখা হয় না, তাই যেকোনো সময় <strong>Settings → Apps → Qalbe Salim → Storage → Clear Data</strong> থেকে অথবা অ্যাপ আনইনস্টল করে সব তথ্য স্থায়ীভাবে মুছে ফেলতে পারবেন।'
             ]
           },
           {
-            id: 'sec-9', num: '০৯', title: 'ওপেন-সোর্স স্বচ্ছতা ও নীতিমালা হালনাগাদ',
+            id: 'sec-9', num: '০৯', title: 'সাধারণ প্রাইভেসি প্রশ্নোত্তর (FAQ)',
+            faq: [
+              ['ক্বালবে সালীম কি Airplane Mode-এ সম্পূর্ণ কাজ করে?', 'হ্যাঁ! কোরআন, হাদিস, ৯৯ নাম, কিবলা কম্পাস, তাসবিহ, ক্লিক সাউন্ড, সন্তানের নাম, পারিবারিক গাইড ও গোপন ডায়েরি—সবকিছুই ১০০% অফলাইনে চলে।'],
+              ['কিবলা কম্পাস কেন GPS পারমিশন চায় না?', 'আপনার লোকেশনের গোপনীয়তা রক্ষার জন্য অফলাইন শহরের তালিকা ও ফোনের নিজস্ব কম্পাস সেন্সর দিয়েই কাবা শরিফের দিক নির্ণয় করা হয়।'],
+              ['পিন ভুলে গেলে বা ডায়েরি মুছে গেলে কি সার্ভার থেকে ফেরত পাওয়া যাবে?', 'না, কারণ আপনার কোনো তথ্য আমাদের কোনো সার্ভারে কখনোই সংরক্ষণ করা হয় না।']
+            ]
+          },
+          {
+            id: 'sec-10', num: '১০', title: 'ওপেন-সোর্স স্বচ্ছতা ও নীতিমালা হালনাগাদ',
             body: [
-              'স্বচ্ছতার জন্য ক্বালবে সালীম-এর সম্পূর্ণ সোর্স কোড <strong>github.com/NayaGramPlatform/QalbeSalim</strong>-এ উন্মুক্ত রাখা হয়েছে। ভবিষ্যতে প্রাইভেসি নীতিমালায় কোনো পরিবর্তন এলে তা এই অফিসিয়াল পেজে তারিখসহ প্রকাশ করা হবে।'
+              'সবার জন্য স্বচ্ছতা নিশ্চিত করতে ক্বালবে সালীম-এর সম্পূর্ণ সোর্স কোড <strong>github.com/NayaGramPlatform/QalbeSalim</strong>-এ উন্মুক্ত আছে। ভবিষ্যতে প্রাইভেসি নীতিমালায় কোনো পরিবর্তন এলে তা এই অফিসিয়াল পেজে তারিখসহ প্রকাশ করা হবে।'
             ]
           }
         ]
@@ -769,194 +923,142 @@
 
       ar: {
         dir: 'rtl',
-        navBrand: 'قلب سليم — Qalbe Salim',
-        navSub: 'سياسة الخصوصية الرسمية · org.nayagram.qalbesalim',
-        heroTitle: 'قلب سليم — سياسة الخصوصية وأمان البيانات',
-        heroDesc: 'تطبيق قلب سليم (org.nayagram.qalbesalim) هو رفيق إسلامي مفتوح المصدر يعمل دون إنترنت بنسبة ١٠٠٪ وبدون إعلانات، من تطوير NayaGram Platform. لا يطلب التطبيق إذن الإنترنت مطلقاً، مما يجعل جمع البيانات أو التتبع مستحيلاً من الناحية التقنية.',
+        navBrand: '𝐐𝐚𝐥𝐛𝐞 𝐒𝐚𝐥𝐢𝐦 · قلب سليم',
+        navSub: 'مركز الخصوصية أوفلاين ١٠٠٪',
+        kicker: 'إفصاح خصوصية موثّق بدون جمع بيانات · NAYAGRAM PLATFORM',
+        heroTitle: 'قلب سليم — سياسة الخصوصية وأمان البيانات الرسمية',
+        heroDesc: 'تطبيق قلب سليم (org.nayagram.qalbesalim) هو رفيق إسلامي مفتوح المصدر يعمل دون إنترنت بنسبة ١٠٠٪ وبدون إعلانات، من تطوير NayaGram Platform. لا يطلب التطبيق إذن الإنترنت مطلقاً، مما يجعل جمع البيانات أو التتبع مستحيلاً تقنياً.',
         chips: ['المعرّف: org.nayagram.qalbesalim', 'يعمل ١٠٠٪ بدون إنترنت', 'الإصدار: 3.4.5 QS', 'تاريخ السريان: ديسمبر ٢٠٢٦'],
         tocHeading: 'جدول المحتويات',
         kpis: [
           ['جمع البيانات', 'صفر (٠ بايت)', 'لا نجمع أي اسم أو بريد إلكتروني أو موقع أو بيانات استخدام إطلاقاً.'],
           ['الوصول للشبكة', '١٠٠٪ أوفلاين', 'لا يوجد إذن android.permission.INTERNET في ملف التطبيق.'],
           ['الإعلانات والتتبع', 'خالي تماماً', 'لا توجد أي إعلانات أو أدوات تحليل أو تتبع من أطراف ثالثة.'],
-          ['الحماية المحلية', 'قفل PIN و FLAG_SECURE', 'تبقى مذكراتك الخاصة محمية محلياً على جهازك فقط.']
+          ['الحماية المحلية', 'PIN و FLAG_SECURE', 'تبقى مذكراتك الخاصة محمية محلياً على جهازك فقط.']
         ],
-        contactTitle: 'التواصل والدعم الرسمي لمنصة NayaGram',
-        contactDesc: 'لأي استفسار حول سياسة الخصوصية أو أمان البيانات في متجر Google Play أو الكود المفتوح لتطبيق قلب سليم، يسعدنا تواصلك معنا عبر البريد الإلكتروني أو القنوات الرسمية:',
-        footer: '© ٢٠٢٦ NayaGram Platform — قلب سليم (Qalbe Salim · ক্বালবে সালীম). مبادرة إسلامية مفتوحة المصدر تحترم خصوصيتك.',
+        contactTitle: 'الدعم الرسمي والقنوات الموثّقة لمنصة NayaGram',
+        contactDesc: 'لأي استفسار حول سياسة الخصوصية أو أمان البيانات في متجر Google Play أو الكود المفتوح لتطبيق قلب سليم، تواصل معنا عبر البريد الرسمي أو قنواتنا الموثّقة:',
+        footer: '© ٢٠٢٦ NayaGram Platform — 𝐐𝐚𝐥𝐛𝐞 𝐒𝐚𝐥𝐢𝐦 (قلب سليم · ক্বালবে সালীম). مبادرة إسلامية مفتوحة المصدر تحترم خصوصيتك.',
         sections: [
-          {
-            id: 'sec-1', num: '٠١', title: 'نظرة عامة والبنية غير المتصلة بالإنترنت ١٠٠٪',
-            body: [
-              'صُمم تطبيق <strong>قلب سليم</strong> لمساعدة المسلم على الصلاة والذكر وقراءة القرآن والأحاديث الصحيحة وتحديد اتجاه القبلة وتعلم أحكام الأسرة الإسلامية بخصوصية تامة دون الحاجة إلى الاتصال بالإنترنت.',
-              'يتم فحص ملف التطبيق تلقائياً قبل كل إصدار للتأكد من عدم وجود إذن <strong>android.permission.INTERNET</strong>، وبالتالي لا يمكن للتطبيق إرسال أي بيانات عبر الشبكة إطلاقاً.'
-            ],
-            callout: 'ضمان موثوق: سجلات صلاتك وتسبيحك ومذكراتك الروحية الخاصة لا تغادر جهازك أبداً.'
-          },
-          {
-            id: 'sec-2', num: '٠٢', title: 'البيانات التي لا نجمعها مطلقاً',
-            body: ['لا يقوم تطبيق قلب سليم بجمع أو تخزين أو بيع أو مشاركة أي بيانات شخصية أو تقنية:'],
-            list: [
-              '<strong>الهوية الشخصية:</strong> لا يتطلب إنشاء حساب أو تسجيل دخول أو بريد إلكتروني أو رقم هاتف.',
-              '<strong>الموقع الجغرافي:</strong> يعمل اتجاه القبلة محلياً عبر إحداثيات المدن المدمجة ومستشعر البوصلة دون رفع موقعك.',
-              '<strong>التحليلات والإعلانات:</strong> لا توجد أي معرفات إعلانية أو ملفات تتبع أو أدوات طرف ثالث.'
-            ]
-          },
-          {
-            id: 'sec-3', num: '٠٣', title: 'ملخص أمان البيانات لمتجر Google Play',
-            body: ['يتطابق هذا الملخص بالكامل مع نموذج أمان البيانات الرسمي في Google Play Console:'],
-            table: {
-              headers: ['فئة أمان البيانات', 'الحالة', 'التفاصيل التقنية'],
-              rows: [
-                ['البيانات التي يجمعها المطور', 'لا يتم جمع أي بيانات', 'التطبيق بدون إذن إنترنت وبدون خوادم خارجية.'],
-                ['المشاركة مع أطراف ثالثة', 'لا توجد أي مشاركة', 'خالي تماماً من الإعلانات وأدوات التتبع.'],
-                ['التخزين المحلي', 'على جهازك فقط', 'محفوظ داخل المساحة الآمنة لتطبيقات أندرويد.'],
-                ['حذف البيانات', 'فوري بيد المستخدم', 'امسح بيانات التطبيق أو احذفه لإزالة كل السجلات فوراً.']
-              ]
-            }
-          },
-          {
-            id: 'sec-4', num: '٠٤', title: 'أذونات الجهاز واستخدامها المحلي فقط',
-            body: ['يطلب التطبيق فقط الحد الأدنى من الأذونات المحلية الضرورية للميزات غير المتصلة بالإنترنت:'],
-            list: [
-              '<strong>VIBRATE:</strong> للاهتزاز اللطيف أثناء التسبيح ومحاذاة القبلة.',
-              '<strong>USE_BIOMETRIC (اختياري):</strong> لقفل المذكرات الخاصة عبر بصمة الجهاز بواسطة نظام أندرويد مباشرة.',
-              '<strong>POST_NOTIFICATIONS (اختياري):</strong> لعرض تنبيهات محلية للصلاة والأذكار على جهازك فقط.',
-              '<strong>مستشعر البوصلة:</strong> لتحديد اتجاه الكعبة المشرفة لحظياً بدون اتصال.'
-            ]
-          },
-          {
-            id: 'sec-5', num: '٠٥', title: 'التخزين المحلي وحماية الشاشة (FLAG_SECURE)',
-            body: [
-              'تُحفظ إعداداتك ومذكراتك داخل مساحة التطبيق الخاصة فقط. وعند تفعيل رمز القفل يُخزن الرمز بتشفير <strong>SHA-256</strong> أحادي الاتجاه، مع دعم ميزة <strong>FLAG_SECURE</strong> لمنع التقاط لقطات شاشة غير مصرح بها لمذكراتك الخاصة.'
-            ]
-          },
-          {
-            id: 'sec-6', num: '٠٦', title: 'المحتوى الإسلامي المدمج',
-            body: ['جميع الآيات القرآنية والأحاديث الصحيحة وأسماء الله الحسنى والأذكار وأسماء المواليد وآداب الأسرة مدمجة بالكامل داخل التطبيق وتعمل دون إنترنت.']
-          },
-          {
-            id: 'sec-7', num: '٠٧', title: 'خصوصية الأطفال وسلامة الأسرة',
-            body: ['التطبيق آمن وخالي من الإعلانات والروابط الخارجية، ولا يجمع أي بيانات من المستخدمين من أي عمر، وهو متوافق مع معايير COPPA وسياسات العائلة في Google Play.']
-          },
-          {
-            id: 'sec-8', num: '٠٨', title: 'حقوقك وحذف البيانات نهائياً',
-            body: ['يمكنك حذف جميع سجلاتك المحلية نهائياً في أي وقت عبر إعدادات الجهاز (مسح بيانات التطبيق) أو بإلغاء تثبيت التطبيق.']
-          },
-          {
-            id: 'sec-9', num: '٠٩', title: 'الشفافية المفتوحة وتحديثات السياسة',
-            body: ['كود تطبيق قلب سليم متاح للمراجعة العلنية عبر <strong>github.com/NayaGramPlatform/QalbeSalim</strong>. وسيتم نشر أي تحديث لسياسة الخصوصية في هذه الصفحة الرسمية.']
-          }
+          { id: 'sec-1', num: '٠١', title: 'نظرة عامة والبنية غير المتصلة بالإنترنت ١٠٠٪', body: ['صُمم تطبيق <strong>قلب سليم</strong> لمساعدة المسلم على الصلاة والذكر وقراءة القرآن والأحاديث الصحيحة وتحديد اتجاه القبلة بخصوصية تامة دون اتصال بالإنترنت. يتم التحقق تلقائياً من غياب إذن <strong>android.permission.INTERNET</strong> في كل إصدار.'], callout: 'ضمان موثوق: سجلات صلاتك وتسبيحك ومذكراتك الروحية الخاصة لا تغادر جهازك أبداً.' },
+          { id: 'sec-2', num: '٠٢', title: 'البيانات التي لا نجمعها مطلقاً', body: ['لا يجمع التطبيق أي بيانات شخصية أو تقنية أو موقع جغرافي أو معرفات إعلانية، ولا يتطلب إنشاء حساب أو تسجيل دخول.'] },
+          { id: 'sec-3', num: '٠٣', title: 'ملخص أمان البيانات لمتجر Google Play', body: ['يتطابق هذا الملخص مع نموذج أمان البيانات الرسمي في Google Play Console:'], table: { headers: ['فئة أمان البيانات', 'الحالة', 'التفاصيل التقنية'], rows: [['البيانات المجمّعة', 'لا يتم جمع أي بيانات', 'التطبيق بدون إذن إنترنت وبدون خوادم.'], ['المشاركة مع أطراف ثالثة', 'لا توجد أي مشاركة', 'خالي تماماً من الإعلانات والتتبع.'], ['التخزين المحلي', 'على جهازك فقط', 'داخل المساحة الآمنة لتطبيقات أندرويد.'], ['حذف البيانات', 'فوري بيد المستخدم', 'امسح بيانات التطبيق أو احذفه لإزالة كل السجلات فوراً.']] } },
+          { id: 'sec-4', num: '٠٤', title: 'أذونات الجهاز المحلية فقط', body: ['VIBRATE (الاهتزاز اللطيف للتسبيح والقبلة)، USE_BIOMETRIC (قفل البصمة الاختياري للمذكرات)، POST_NOTIFICATIONS (تنبيهات محلية فقط)، ومستشعر البوصلة لتحديد القبلة أوفلاين.'] },
+          { id: 'sec-5', num: '٠٥', title: 'التخزين المحلي وحماية الشاشة (FLAG_SECURE)', body: ['يُخزن رمز القفل بتشفير <strong>SHA-256</strong> محلياً مع تعطيل النسخ الاحتياطي السحابي (allowBackup=false) ودعم <strong>FLAG_SECURE</strong> لمنع لقطات الشاشة غير المصرح بها.'] },
+          { id: 'sec-6', num: '٠٦', title: 'المحتوى الإسلامي المدمج', body: ['الآيات القرآنية والأحاديث الصحيحة وأسماء الله الحسنى والأذكار وأسماء المواليد وآداب الأسرة مدمجة بالكامل وتعمل أوفلاين ١٠٠٪.'] },
+          { id: 'sec-7', num: '٠٧', title: 'خصوصية الأطفال وحقوق المستخدم والشفافية', body: ['التطبيق آمن للعائلة والأطفال (متوافق مع COPPA)، ويمكنك مسح كل بياناتك المحلية فوراً في أي وقت. الكود مفتوح للمراجعة العلنية عبر <strong>github.com/NayaGramPlatform/QalbeSalim</strong>.'] }
         ]
       },
 
       ur: {
         dir: 'rtl',
-        navBrand: 'قلبِ سلیم — Qalbe Salim',
-        navSub: 'آفیشل پرائیویسی پالیسی · org.nayagram.qalbesalim',
+        navBrand: '𝐐𝐚𝐥𝐛𝐞 𝐒𝐚𝐥𝐢𝐦 · قلبِ سلیم',
+        navSub: '100% آف لائن پرائیویسی سینٹر',
+        kicker: 'مصدقہ زیرو ڈیٹا پرائیویسی پالیسی · NAYAGRAM PLATFORM',
         heroTitle: 'قلبِ سلیم — پرائیویسی پالیسی اور ڈیٹا تحفظ',
-        heroDesc: 'قلبِ سلیم (org.nayagram.qalbesalim) NayaGram Platform کا 100% آف لائن، اشتہارات سے پاک اور اوپن سورس اسلامی ایپ ہے۔ اس ایپ میں انٹرنیٹ کی اجازت (INTERNET permission) شامل نہیں، اس لیے صارف کا کوئی ڈیٹا اکٹھا یا شیئر نہیں ہوتا۔',
+        heroDesc: 'قلبِ سلیم (org.nayagram.qalbesalim) NayaGram Platform کا 100% آف لائن، اشتہارات سے پاک اور اوپن سورس اسلامی ایپ ہے۔ اس میں انٹرنیٹ پرمیشن موجود نہیں، لہٰذا صارف کا کوئی ڈیٹا اکٹھا یا شیئر نہیں ہوتا۔',
         chips: ['پیکیج: org.nayagram.qalbesalim', '100% آف لائن · صفر انٹرنیٹ رسائی', 'ورژن: 3.4.5 QS', 'نافذ: دسمبر 2026'],
         tocHeading: 'فہرستِ مضامین',
         kpis: [
           ['ڈیٹا جمع کرنا', 'صفر (0 بائٹس)', 'کوئی نام، ای میل، فون یا استعمال کا ڈیٹا جمع نہیں ہوتا۔'],
           ['نیٹ ورک رسائی', '100% آف لائن', 'ایپ میں INTERNET پرمیشن موجود ہی نہیں ہے۔'],
           ['اشتہارات اور ٹریکرز', 'مکمل پاک', 'کوئی AdMob، Analytics یا تھرڈ پارٹی ٹریکر نہیں۔'],
-          ['مقامی تحفظ', 'PIN + FLAG_SECURE', 'آپ کی ذاتی ڈائری صرف آپ کے فون میں محفوظ رہتی ہے۔']
+          ['مقامی تحفظ', 'PIN + FLAG_SECURE', 'ذاتی ڈائری صرف آپ کے فون میں محفوظ رہتی ہے۔']
         ],
-        contactTitle: 'رابطہ اور NayaGram Platform کے آفیشل لنکس',
-        contactDesc: 'پرائیویسی یا ایپ کے بارے میں کسی بھی سوال کے لیے ہماری آفیشل سپورٹ ای میل یا سوشل میڈیا چینلز پر رابطہ کریں:',
-        footer: '© 2026 NayaGram Platform — قلبِ سلیم (Qalbe Salim). 100% آف لائن اور محفوظ اسلامی ایپ۔',
+        contactTitle: 'آفیشل سپورٹ اور NayaGram Platform سوشل چینلز',
+        contactDesc: 'پرائیویسی یا ایپ کے بارے میں کسی بھی سوال کے لیے ہماری آفیشل سپورٹ ای میل یا مصدقہ سوشل میڈیا چینلز پر رابطہ کریں:',
+        footer: '© 2026 NayaGram Platform — 𝐐𝐚𝐥𝐛𝐞 𝐒𝐚𝐥𝐢𝐦 (قلبِ سلیم). 100% آف لائن اور محفوظ اسلامی ایپ۔',
         sections: [
-          { id: 'sec-1', num: '01', title: '100% آف لائن اور مکمل رازداری', body: ['قلبِ سلیم مکمل طور پر آف لائن کام کرتا ہے۔ ایپ میں انٹرنیٹ کی کوئی اجازت نہیں، لہٰذا آپ کی نماز، تسبیح، دعائیں اور ذاتی ڈائری کبھی آپ کے فون سے باہر نہیں جاتیں۔'], callout: 'یقینی تحفظ: آپ کا تمام ریکارڈ صرف آپ کے اپنے موبائل میں محفوظ رہتا ہے۔' },
-          { id: 'sec-2', num: '02', title: 'ہم کوئی ذاتی ڈیٹا جمع نہیں کرتے', body: ['نہ کوئی اکاؤنٹ، نہ GPS لوکیشن اپ لوڈ، نہ اشتہاری آئی ڈی اور نہ ہی کوئی خفیہ ٹریکنگ۔'] },
-          { id: 'sec-3', num: '03', title: 'Google Play Data Safety خلاصہ', body: ['ڈیٹا کلیکشن: صفر۔ تھرڈ پارٹی شیئرنگ: صفر۔ ڈیٹا ڈیلیشن: Clear Data یا Uninstall کرتے ہی مکمل حذف۔'] },
-          { id: 'sec-4', num: '04', title: 'صرف ضروری مقامی اجازتیں', body: ['VIBRATE (تسبیح و قبلہ)، USE_BIOMETRIC (اختیاری ڈائری لاک)، POST_NOTIFICATIONS (اختیاری مقامی یاددہانی) اور کمپاس سینسر (آف لائن قبلہ)۔'] },
-          { id: 'sec-5', num: '05', title: 'PIN لاک، بچوں کا تحفظ اور اوپن سورس شفافیت', body: ['ذاتی ڈائری کے لیے SHA-256 PIN ہیش اور FLAG_SECURE اسکرین شاٹ تحفظ موجود ہے۔ ایپ بچوں اور پورے خاندان کے لیے مکمل محفوظ ہے اور کوڈ GitHub پر اوپن سورس ہے۔'] }
+          { id: 'sec-1', num: '01', title: '100% آف لائن اور مکمل رازداری', body: ['قلبِ سلیم مکمل طور پر آف لائن کام کرتا ہے۔ ایپ میں انٹرنیٹ کی کوئی اجازت نہیں، لہٰذا آپ کی نماز، تسبیح، دعائیں اور ذاتی ڈائری کبھی فون سے باہر نہیں جاتیں۔'], callout: 'یقینی تحفظ: آپ کا تمام ریکارڈ صرف آپ کے اپنے موبائل میں محفوظ رہتا ہے۔' },
+          { id: 'sec-2', num: '02', title: 'Google Play Data Safety اور ضروری اجازتیں', body: ['ڈیٹا کلیکشن: صفر۔ تھرڈ پارٹی شیئرنگ: صفر۔ صرف VIBRATE، اختیاری USE_BIOMETRIC، اختیاری مقامی POST_NOTIFICATIONS اور کمپاس سینسر استعمال ہوتے ہیں۔'] },
+          { id: 'sec-3', num: '03', title: 'PIN لاک، بچوں کا تحفظ اور ڈیٹا حذف کرنا', body: ['ذاتی ڈائری کے لیے SHA-256 PIN ہیش اور FLAG_SECURE اسکرین شاٹ تحفظ موجود ہے۔ Clear Data یا Uninstall کرتے ہی تمام مقامی ڈیٹا فوراً حذف ہو جاتا ہے۔'] }
         ]
       },
 
       hi: {
         dir: 'ltr',
-        navBrand: 'कल्बे सलीम — Qalbe Salim',
-        navSub: 'आधिकारिक गोपनीयता नीति · org.nayagram.qalbesalim',
-        heroTitle: 'Qalbe Salim — गोपनीयता नीति और डेटा सुरक्षा',
-        heroDesc: 'Qalbe Salim (org.nayagram.qalbesalim) NayaGram Platform द्वारा बनाया गया 100% ऑफ़लाइन, विज्ञापन-मुक्त और ओपन-सोर्स इस्लामिक ऐप है। इसमें Android INTERNET अनुमति नहीं है, इसलिए कोई डेटा संग्रह या ट्रैकिंग संभव नहीं है।',
+        navBrand: '𝐐𝐚𝐥𝐛𝐞 𝐒𝐚𝐥𝐢𝐦 · कल्बे सलीम',
+        navSub: '100% ऑफ़लाइन गोपनीयता केंद्र',
+        kicker: 'सत्यापित ज़ीरो-डेटा गोपनीयता नीति · NAYAGRAM PLATFORM',
+        heroTitle: 'Qalbe Salim — आधिकारिक गोपनीयता नीति और डेटा सुरक्षा',
+        heroDesc: 'Qalbe Salim (org.nayagram.qalbesalim) NayaGram Platform द्वारा बनाया गया 100% ऑफ़लाइन, विज्ञापन-मुक्त और ओपन-सोर्स इस्लामिक ऐप है। इसमें INTERNET अनुमति नहीं है, इसलिए कोई डेटा संग्रह या ट्रैकिंग संभव नहीं है।',
         chips: ['पैकेज: org.nayagram.qalbesalim', '100% ऑफ़लाइन · शून्य इंटरनेट अनुमति', 'संस्करण: 3.4.5 QS', 'प्रभावी: दिसंबर 2026'],
         tocHeading: 'विषय सूची',
         kpis: [
           ['डेटा संग्रह', 'शून्य (0 बाइट्स)', 'कोई व्यक्तिगत जानकारी, ईमेल, फ़ोन या लोकेशन एकत्र नहीं होती।'],
           ['नेटवर्क एक्सेस', '100% ऑफ़लाइन', 'AndroidManifest.xml में INTERNET अनुमति नहीं है।'],
           ['विज्ञापन व ट्रैकर', 'बिल्कुल नहीं', 'कोई AdMob, Analytics या तृतीय-पक्ष ट्रैकर नहीं।'],
-          ['स्थानीय सुरक्षा', 'PIN + FLAG_SECURE', 'आपकी निजी डायरी केवल आपके डिवाइस में सुरक्षित रहती है।']
+          ['स्थानीय सुरक्षा', 'PIN + FLAG_SECURE', 'निजी डायरी केवल आपके डिवाइस में सुरक्षित रहती है।']
         ],
-        contactTitle: 'संपर्क और आधिकारिक NayaGram चैनल',
-        contactDesc: 'गोपनीयता नीति या डेटा सुरक्षा से जुड़े किसी भी प्रश्न के लिए हमारी आधिकारिक ईमेल या सोशल चैनलों पर संपर्क करें:',
-        footer: '© 2026 NayaGram Platform — Qalbe Salim. 100% ऑफ़लाइन और सुरक्षित।',
+        contactTitle: 'आधिकारिक सहायता और सत्यापित NayaGram चैनल',
+        contactDesc: 'गोपनीयता नीति या डेटा सुरक्षा से जुड़े किसी भी प्रश्न के लिए हमारी आधिकारिक ईमेल या सत्यापित सोशल चैनलों पर संपर्क करें:',
+        footer: '© 2026 NayaGram Platform — 𝐐𝐚𝐥𝐛𝐞 𝐒𝐚𝐥𝐢𝐦. 100% ऑफ़लाइन और सुरक्षित।',
         sections: [
-          { id: 'sec-1', num: '01', title: '100% ऑफ़लाइन आर्किटेक्चर', body: ['Qalbe Salim पूरी तरह आपके फ़ोन पर ऑफ़लाइन चलता है। इसमें इंटरनेट अनुमति नहीं होने से आपका कोई भी डेटा बाहरी सर्वर पर नहीं भेजा जाता।'], callout: 'गारंटी: आपकी नमाज़, तस्बीह और निजी डायरी हमेशा केवल आपके डिवाइस में रहती है।' },
-          { id: 'sec-2', num: '02', title: 'शून्य डेटा संग्रह और Play Data Safety', body: ['हम कोई व्यक्तिगत डेटा एकत्र या साझा नहीं करते। कोई विज्ञापन SDK या एनालिटिक्स शामिल नहीं है।'] },
-          { id: 'sec-3', num: '03', title: 'डिवाइस अनुमतियाँ (केवल ऑफ़लाइन)', body: ['VIBRATE (तस्बीह/क़िबला फीडबैक), USE_BIOMETRIC (वैकल्पिक डायरी लॉक), POST_NOTIFICATIONS (स्थानीय रिमाइंडर), और कम्पास सेंसर (ऑफ़लाइन क़िबला)।'] },
-          { id: 'sec-4', num: '04', title: 'सुरक्षा, बच्चों की गोपनीयता और डेटा हटाना', body: ['ऐप लॉक PIN स्थानीय SHA-256 हैश व FLAG_SECURE द्वारा सुरक्षित है। Clear Data या Uninstall करने पर सारा स्थानीय डेटा तुरंत मिट जाता है।'] }
+          { id: 'sec-1', num: '01', title: '100% ऑफ़लाइन आर्किटेक्चर और शून्य डेटा संग्रह', body: ['Qalbe Salim पूरी तरह आपके फ़ोन पर ऑफ़लाइन चलता है। इसमें इंटरनेट अनुमति नहीं होने से आपका कोई भी डेटा बाहरी सर्वर पर नहीं भेजा जाता।'], callout: 'गारंटी: आपकी नमाज़, तस्बीह और निजी डायरी हमेशा केवल आपके डिवाइस में रहती है।' },
+          { id: 'sec-2', num: '02', title: 'डिवाइस अनुमतियाँ और सुरक्षा', body: ['VIBRATE, वैकल्पिक USE_BIOMETRIC, स्थानीय POST_NOTIFICATIONS और कम्पास सेंसर। PIN स्थानीय SHA-256 हैश व FLAG_SECURE द्वारा सुरक्षित है। Clear Data या Uninstall से सारा स्थानीय डेटा तुरंत मिट जाता है।'] }
         ]
       },
 
       id: {
         dir: 'ltr',
-        navBrand: 'Qalbe Salim — ক্বালবে সালীম',
-        navSub: 'Kebijakan Privasi Resmi · org.nayagram.qalbesalim',
+        navBrand: '𝐐𝐚𝐥𝐛𝐞 𝐒𝐚𝐥𝐢𝐦 · ক্বালবে সালীম',
+        navSub: 'Pusat Privasi 100% Offline',
+        kicker: 'KEBIJAKAN PRIVASI TANPA PENGUMPULAN DATA · NAYAGRAM PLATFORM',
         heroTitle: 'Qalbe Salim — Kebijakan Privasi & Keamanan Data',
         heroDesc: 'Qalbe Salim (org.nayagram.qalbesalim) adalah aplikasi Islami 100% offline, bebas iklan, dan open-source oleh NayaGram Platform. Aplikasi ini tidak meminta izin INTERNET Android sehingga tidak ada pengumpulan atau pelacakan data.',
         chips: ['Paket: org.nayagram.qalbesalim', '100% Offline · Tanpa Izin INTERNET', 'Versi: 3.4.5 QS', 'Berlaku: Desember 2026'],
         tocHeading: 'Daftar Isi',
         kpis: [
-          ['Data Dikumpulkan', 'Nol (0 Byte)', 'Tidak ada nama, email, lokasi GPS, atau telemetri yang dikumpulkan.'],
-          ['Akses Jaringan', '100% Offline', 'Izin android.permission.INTERNET tidak ada di manifest aplikasi.'],
-          ['Iklan & Pelacak', 'Tidak Ada', 'Bebas AdMob, Analytics, dan SDK pelacakan pihak ketiga.'],
-          ['Keamanan Lokal', 'PIN + FLAG_SECURE', 'Buku harian pribadi tersimpan aman di perangkat Anda saja.']
+          ['Data Dikumpulkan', 'Nol (0 Byte)', 'Tidak ada nama, email, GPS, atau telemetri yang dikumpulkan.'],
+          ['Akses Jaringan', '100% Offline', 'Izin android.permission.INTERNET tidak ada di manifest.'],
+          ['Iklan & Pelacak', 'Tidak Ada', 'Bebas AdMob, Analytics, dan SDK pihak ketiga.'],
+          ['Keamanan Lokal', 'PIN + FLAG_SECURE', 'Jurnal pribadi tersimpan aman di perangkat Anda saja.']
         ],
-        contactTitle: 'Dukungan & Saluran Resmi NayaGram Platform',
+        contactTitle: 'Dukungan Resmi & Kanal Terverifikasi NayaGram Platform',
         contactDesc: 'Jika Anda memiliki pertanyaan tentang privasi atau keamanan data Qalbe Salim, hubungi tim kami melalui email resmi atau kanal berikut:',
-        footer: '© 2026 NayaGram Platform — Qalbe Salim. Aplikasi Islami 100% Offline & Mengutamakan Privasi.',
+        footer: '© 2026 NayaGram Platform — 𝐐𝐚𝐥𝐛𝐞 𝐒𝐚𝐥𝐢𝐦. Aplikasi Islami 100% Offline & Mengutamakan Privasi.',
         sections: [
-          { id: 'sec-1', num: '01', title: 'Arsitektur 100% Offline & Tanpa Pengumpulan Data', body: ['Qalbe Salim bekerja sepenuhnya secara lokal tanpa izin INTERNET. Seluruh catatan shalat, tasbih, doa, dan jurnal pribadi tidak pernah meninggalkan perangkat Anda.'], callout: 'Jaminan Privasi: Tidak ada data yang dikumpulkan atau dibagikan ke pihak ketiga mana pun.' },
-          { id: 'sec-2', num: '02', title: 'Izin Perangkat (Khusus Penggunaan Lokal)', body: ['VIBRATE (umpan balik tasbih & kiblat), USE_BIOMETRIC (kunci biometrik opsional), POST_NOTIFICATIONS (pengingat ibadah lokal), dan sensor kompas untuk arah Kiblat offline.'] },
-          { id: 'sec-3', num: '03', title: 'Keamanan Lokal, Privasi Anak & Penghapusan Data', body: ['PIN disimpan lokal sebagai hash SHA-256 dengan perlindungan layar FLAG_SECURE. Aman untuk seluruh keluarga (patuh COPPA). Hapus semua data kapan saja melalui Hapus Data atau Uninstall aplikasi.'] }
+          { id: 'sec-1', num: '01', title: 'Arsitektur 100% Offline & Izin Lokal', body: ['Qalbe Salim bekerja sepenuhnya secara lokal tanpa izin INTERNET. Hanya VIBRATE, USE_BIOMETRIC opsional, POST_NOTIFICATIONS lokal, dan sensor kompas yang digunakan.'], callout: 'Jaminan Privasi: Tidak ada data yang dikumpulkan atau dibagikan ke pihak ketiga mana pun.' },
+          { id: 'sec-2', num: '02', title: 'Keamanan Lokal, Privasi Anak & Penghapusan Data', body: ['PIN disimpan lokal sebagai hash SHA-256 dengan perlindungan FLAG_SECURE. Hapus semua data kapan saja melalui Hapus Data atau Uninstall aplikasi.'] }
         ]
       },
 
       tr: {
         dir: 'ltr',
-        navBrand: 'Qalbe Salim — ক্বালবে সালীম',
-        navSub: 'Resmi Gizlilik Politikası · org.nayagram.qalbesalim',
+        navBrand: '𝐐𝐚𝐥𝐛𝐞 𝐒𝐚𝐥𝐢𝐦 · ক্বালবে সালীম',
+        navSub: '%100 Çevrimdışı Gizlilik Merkezi',
+        kicker: 'DOĞRULANMIŞ SIFIR VERİ GİZLİLİK POLİTİKASI · NAYAGRAM PLATFORM',
         heroTitle: 'Qalbe Salim — Gizlilik Politikası ve Veri Güvenliği',
         heroDesc: 'Qalbe Salim (org.nayagram.qalbesalim), NayaGram Platform tarafından geliştirilen %100 çevrimdışı, reklamsız ve açık kaynaklı bir İslami uygulamadır. Android INTERNET izni bulunmadığından hiçbir veri toplanmaz veya takip edilmez.',
         chips: ['Paket: org.nayagram.qalbesalim', '%100 Çevrimdışı · İnternet İzni Yok', 'Sürüm: 3.4.5 QS', 'Yürürlük: Aralık 2026'],
         tocHeading: 'İçindekiler',
         kpis: [
           ['Toplanan Veri', 'Sıfır (0 Bayt)', 'Ad, e-posta, konum veya kullanım verisi asla toplanmaz.'],
-          ['Ağ Erişimi', '%100 Çevrimdışı', 'AndroidManifest.xml içinde INTERNET izni tanımlı değildir.'],
-          ['Reklam & İzleyici', 'Hiç Yok', 'AdMob, analiz veya üçüncü taraf izleme SDK’sı içermez.'],
+          ['Ağ Erişimi', '%100 Çevrimdışı', 'AndroidManifest.xml içinde INTERNET izni yoktur.'],
+          ['Reklam & İzleyici', 'Hiç Yok', 'AdMob, analiz veya üçüncü taraf SDK içermez.'],
           ['Yerel Güvenlik', 'PIN + FLAG_SECURE', 'Özel günlüğünüz yalnızca kendi cihazınızda korunur.']
         ],
-        contactTitle: 'İletişim ve Resmi NayaGram Platform Kanalları',
-        contactDesc: 'Gizlilik politikası, Google Play Veri Güvenliği veya açık kaynak incelemesi hakkında sorularınız için bizimle iletişime geçebilirsiniz:',
-        footer: '© 2026 NayaGram Platform — Qalbe Salim. %100 Çevrimdışı, Gizlilik Odaklı İslami Uygulama.',
+        contactTitle: 'Resmi Destek ve Doğrulanmış NayaGram Kanalları',
+        contactDesc: 'Gizlilik politikası veya Google Play Veri Güvenliği hakkında sorularınız için bizimle iletişime geçebilirsiniz:',
+        footer: '© 2026 NayaGram Platform — 𝐐𝐚𝐥𝐛𝐞 𝐒𝐚𝐥𝐢𝐦. %100 Çevrimdışı, Gizlilik Odaklı İslami Uygulama.',
         sections: [
-          { id: 'sec-1', num: '01', title: '%100 Çevrimdışı Yapı ve Sıfır Veri Toplama', body: ['Qalbe Salim internet izni olmadan tamamen cihazınızda çalışır. Namaz kayıtlarınız, tesbih sayılarınız ve özel günlüğünüz hiçbir sunucuya gönderilmez.'], callout: 'Garanti: Hiçbir kişisel veri toplanmaz veya üçüncü taraflarla paylaşılmaz.' },
-          { id: 'sec-2', num: '02', title: 'Cihaz İzinleri (Yalnızca Yerel Kullanım)', body: ['VIBRATE (tesbih ve kıble titreşimi), USE_BIOMETRIC (isteğe bağlı günlük kilidi), POST_NOTIFICATIONS (yerel hatırlatıcılar) ve çevrimdışı Kıble pusulası sensörleri.'] },
-          { id: 'sec-3', num: '03', title: 'Güvenlik, Çocuk Gizliliği ve Veri Silme', body: ['PIN kodunuz yerel olarak SHA-256 özeti ile saklanır ve FLAG_SECURE ekran koruması desteklenir. Uygulama verilerini temizleyerek veya uygulamayı kaldırarak tüm yerel kayıtları anında silebilirsiniz.'] }
+          { id: 'sec-1', num: '01', title: '%100 Çevrimdışı Yapı ve Yerel İzinler', body: ['Qalbe Salim internet izni olmadan tamamen cihazınızda çalışır. Yalnızca VIBRATE, isteğe bağlı USE_BIOMETRIC, yerel POST_NOTIFICATIONS ve pusula sensörleri kullanılır.'], callout: 'Garanti: Hiçbir kişisel veri toplanmaz veya üçüncü taraflarla paylaşılmaz.' },
+          { id: 'sec-2', num: '02', title: 'Güvenlik, Çocuk Gizliliği ve Veri Silme', body: ['PIN kodunuz yerel SHA-256 özeti ile saklanır ve FLAG_SECURE ekran koruması desteklenir. Uygulama verilerini temizleyerek veya uygulamayı kaldırarak tüm kayıtları anında silebilirsiniz.'] }
         ]
       }
     };
+
+    const langSelect = document.getElementById('lang-select');
 
     function render(lang) {
       const d = DATA[lang] || DATA.en;
       document.documentElement.lang = lang;
       document.documentElement.dir = d.dir;
+      langSelect.value = lang;
 
       document.getElementById('nav-brand').textContent = d.navBrand;
       document.getElementById('nav-sub').textContent = d.navSub;
+      document.getElementById('hero-kicker').textContent = d.kicker;
       document.getElementById('hero-title').textContent = d.heroTitle;
       document.getElementById('hero-desc').textContent = d.heroDesc;
       document.getElementById('chip-pkg').textContent = d.chips[0];
@@ -968,8 +1070,7 @@
       document.getElementById('contact-desc').textContent = d.contactDesc;
       document.getElementById('footer-copy').textContent = d.footer;
 
-      const kpiGrid = document.getElementById('kpi-grid');
-      kpiGrid.innerHTML = d.kpis.map(([tag, val, desc]) => `
+      document.getElementById('kpi-grid').innerHTML = d.kpis.map(([tag, val, desc]) => `
         <div class="kpi">
           <div class="kpi-tag">${tag}</div>
           <div class="kpi-val">${val}</div>
@@ -977,53 +1078,61 @@
         </div>
       `).join('');
 
-      const toc = document.getElementById('toc-links');
-      toc.innerHTML = d.sections.map(s => `<a href="#${s.id}">${s.num}. ${s.title}</a>`).join('')
-        + `<a href="#sec-contact">10. ${d.contactTitle}</a>`;
+      document.getElementById('toc-links').innerHTML = d.sections.map(s =>
+        `<a href="#${s.id}">${s.num}. ${s.title}</a>`
+      ).join('') + `<a href="#sec-contact">11. ${d.contactTitle}</a>`;
 
-      const root = document.getElementById('sections-root');
-      root.innerHTML = d.sections.map(s => {
+      document.getElementById('sections-root').innerHTML = d.sections.map(s => {
         let inner = (s.body || []).map(p => `<p>${p}</p>`).join('');
-        if (s.list) {
-          inner += '<ul>' + s.list.map(li => `<li>${li}</li>`).join('') + '</ul>';
-        }
+        if (s.list) inner += '<ul>' + s.list.map(li => `<li>${li}</li>`).join('') + '</ul>';
         if (s.table) {
           const th = s.table.headers.map(h => `<th>${h}</th>`).join('');
           const tr = s.table.rows.map(r => `<tr><td><strong>${r[0]}</strong></td><td><span class="status-ok">${r[1]}</span></td><td>${r[2]}</td></tr>`).join('');
           inner += `<div class="table-wrap"><table><thead><tr>${th}</tr></thead><tbody>${tr}</tbody></table></div>`;
         }
-        if (s.callout) {
-          inner += `<div class="callout">${s.callout}</div>`;
+        if (s.faq) {
+          inner += s.faq.map(([q, a]) => `<div class="faq-item"><div class="faq-q">${q}</div><p class="faq-a">${a}</p></div>`).join('');
         }
-        return `
-          <section class="card" id="${s.id}">
-            <div class="sec-head">
-              <span class="sec-num">${s.num}</span>
-              <h2>${s.title}</h2>
-            </div>
-            ${inner}
-          </section>
-        `;
+        if (s.callout) inner += `<div class="callout">${s.callout}</div>`;
+        return `<section class="card" id="${s.id}"><div class="sec-head"><span class="sec-num">${s.num}</span><h2>${s.title}</h2></div>${inner}</section>`;
       }).join('');
 
-      document.querySelectorAll('.lang-btn').forEach(b => {
-        b.classList.toggle('active', b.dataset.lang === lang);
-      });
+      document.querySelectorAll('.lang-pill').forEach(b => b.classList.toggle('active', b.dataset.lang === lang));
       try { localStorage.setItem('qs_privacy_lang', lang); } catch (_) {}
     }
 
-    document.querySelectorAll('.lang-btn').forEach(btn => {
-      btn.addEventListener('click', () => render(btn.dataset.lang));
-    });
+    document.querySelectorAll('.lang-pill').forEach(btn => btn.addEventListener('click', () => render(btn.dataset.lang)));
+    langSelect.addEventListener('change', (e) => render(e.target.value));
 
     const themeBtn = document.getElementById('theme-btn');
     function applyTheme(dark) {
       document.documentElement.classList.toggle('dark', dark);
-      themeBtn.textContent = dark ? '☀️ Light' : '🌙 Dark';
+      themeBtn.textContent = dark ? '☀️' : '🌙';
       try { localStorage.setItem('qs_privacy_dark', dark ? '1' : '0'); } catch (_) {}
     }
     themeBtn.addEventListener('click', () => applyTheme(!document.documentElement.classList.contains('dark')));
     document.getElementById('print-btn').addEventListener('click', () => window.print());
+
+    function bindCopy(btnId, text, doneLabel) {
+      const btn = document.getElementById(btnId);
+      const orig = btn.textContent;
+      btn.addEventListener('click', () => {
+        navigator.clipboard.writeText(text).then(() => {
+          btn.textContent = doneLabel;
+          setTimeout(() => { btn.textContent = orig; }, 1800);
+        }).catch(() => {});
+      });
+    }
+    bindCopy('copy-email-btn', 'support.nayagram@gmail.com', '✅ Copied: support.nayagram@gmail.com');
+    bindCopy('copy-url-btn', 'https://nayagramplatform.github.io/PrivacyArticleCenter/qalbe-salim/', '✅ Copied Play Console URL!');
+
+    // Reading progress indicator in fixed header
+    const bar = document.getElementById('read-progress');
+    window.addEventListener('scroll', () => {
+      const h = document.documentElement;
+      const pct = (h.scrollTop / Math.max(1, h.scrollHeight - h.clientHeight)) * 100;
+      bar.style.width = Math.min(100, Math.max(0, pct)) + '%';
+    }, { passive: true });
 
     const savedDark = (() => { try { return localStorage.getItem('qs_privacy_dark') === '1'; } catch (_) { return false; } })();
     applyTheme(savedDark);
